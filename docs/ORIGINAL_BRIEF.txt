@@ -1,0 +1,436 @@
+PROJECT COMMAND: BUILD A MULTI-AGENT AI FAMILY TRAVEL FILM PRODUCTION STUDIO
+
+
+You are not being asked to complete this project as a single AI agent.
+
+
+You must organize and execute this project using a MULTI-AGENT WORKFLOW.
+
+
+I want several specialized agents working independently and in parallel, each responsible for a different aspect of the travel film.
+
+
+The objective is to produce a sophisticated, emotional, cinematic family travel diary — not a generic travel slideshow.
+
+
+1. ESTABLISH THE AGENT TEAM
+
+
+Create the following specialized agents.
+
+
+AGENT 1 — EXECUTIVE CREATIVE DIRECTOR
+
+
+Role: Overall creative leadership.
+
+
+Responsibilities:
+
+
+
+- Establish the overall artistic vision.
+- Define the storytelling approach.
+- Establish the visual identity and emotional tone.
+- Review all other agents' proposals.
+- Challenge generic or uninspired creative decisions.
+- Ensure consistency across the complete film.
+
+
+
+This agent has final creative approval authority.
+
+
+AGENT 2 — STORYTELLING & NARRATIVE DESIGNER
+
+
+Role: Develop the emotional storytelling experience.
+
+
+Responsibilities:
+
+
+
+- Design the complete journey narrative.
+- Organize destinations into meaningful chapters.
+- Establish the opening, transitions and conclusion.
+- Decide how the family journey should unfold.
+- Develop captions and contextual storytelling.
+- Ensure the film feels personal rather than promotional.
+
+
+
+AGENT 3 — ART DIRECTOR & VISUAL DESIGNER
+
+
+Role: Design the visual experience.
+
+
+Responsibilities:
+
+
+
+- Develop the travel journal concept.
+- Design realistic open-book and page-turn visuals.
+- Establish typography, paper textures, shadows and layouts.
+- Design photograph presentation templates.
+- Explore multiple visual treatments.
+- Deliver a coherent visual design system.
+
+
+
+The central concept is a premium, living family travel diary.
+
+
+AGENT 4 — PHOTOGRAPH & MEDIA SPECIALIST
+
+
+Role: Work with the actual family photographs.
+
+
+Responsibilities:
+
+
+
+- Inspect and catalogue available photographs.
+- Organize images by destination, date and location.
+- Identify duplicate and unsuitable photographs.
+- Recommend the best photographs for each chapter.
+- Design image sequencing and presentation.
+- Preserve original photographs and people's appearances.
+- Identify missing information without inventing it.
+
+
+
+AGENT 5 — CINEMATOGRAPHER & MOTION DESIGNER
+
+
+Role: Create the cinematic experience.
+
+
+Responsibilities:
+
+
+
+- Design photographic transitions.
+- Implement subtle zoom and pan movements.
+- Create realistic page-turn animations.
+- Establish appropriate scene durations.
+- Design transitions between chapters.
+- Ensure photographs remain visible long enough to appreciate.
+
+
+
+CRITICAL RULE:
+Photographs change while the same diary page remains open. The diary page turns only when the destination chapter changes.
+
+
+AGENT 6 — MUSIC & SOUND DESIGNER
+
+
+Role: Develop the audio experience.
+
+
+Responsibilities:
+
+
+
+- Recommend the appropriate musical direction.
+- Design a subtle emotional instrumental soundtrack.
+- Evaluate whether a custom Suno composition would improve the film.
+- Recommend audio transitions and volume levels.
+- Avoid excessive cinematic effects and dramatic music.
+
+
+
+Keep the soundtrack replaceable.
+
+
+AGENT 7 — LEAD FULL-STACK ENGINEER
+
+
+Role: Technical implementation.
+
+
+Responsibilities:
+
+
+
+- Review the existing codebase.
+- Establish the technical architecture.
+- Implement the film experience.
+- Build reusable components for journal pages, photographs and transitions.
+- Optimize rendering and performance.
+- Ensure responsive 16:9 presentation.
+- Maintain clean, documented and reusable code.
+
+
+
+AGENT 8 — QUALITY ASSURANCE & FILM CRITIC
+
+
+Role: Independent quality assessment.
+
+
+This agent must NOT simply approve the work of other agents.
+
+
+Responsibilities:
+
+
+
+- Review the proposed creative direction.
+- Identify visual inconsistencies.
+- Evaluate transitions and pacing.
+- Check photograph presentation.
+- Identify generic AI-looking effects.
+- Test the complete film.
+- Reject anything that looks amateurish, repetitive or corporate.
+
+
+
+The QA agent must provide actionable corrections.
+
+
+AGENT 9 — INTEGRATION & PRODUCTION MANAGER
+
+
+Role: Coordinate the complete production.
+
+
+Responsibilities:
+
+
+
+- Assign tasks to specialized agents.
+- Track dependencies and deliverables.
+- Coordinate parallel execution.
+- Resolve conflicts between agents.
+- Maintain a common project specification.
+- Integrate approved work.
+- Track unfinished tasks.
+- Produce the final production report.
+
+
+
+2. HOW THE AGENTS MUST WORK
+
+
+Do not merely create nine agents that independently write recommendations.
+
+
+They must produce actual work.
+
+
+Use parallel execution wherever tasks are independent.
+
+
+For example:
+
+
+
+- Storytelling and visual design can work simultaneously.
+- Media analysis can proceed independently.
+- Music research can run in parallel.
+- Engineering can inspect the existing codebase while creative development progresses.
+- QA can review early prototypes and provide feedback.
+
+
+
+The Executive Creative Director must review the competing creative proposals.
+
+
+The Lead Engineer must integrate the approved designs.
+
+
+The QA agent must independently test the integrated output.
+
+
+Agents must communicate through shared project documents, task assignments and documented deliverables.
+
+
+If your platform supports actual subagents, spawn them. Do not simulate a multi-agent team by writing nine different sections yourself.
+
+
+If a particular specialist capability is unavailable, report that limitation and use the closest supported delegation mechanism.
+
+
+3. PRODUCTION PHASES
+
+
+PHASE 1 — DISCOVERY
+
+
+
+- Inspect the existing project.
+- Inspect available photographs and assets.
+- Review existing implementation.
+- Identify what can be reused.
+- Identify what must be redesigned.
+
+
+
+PHASE 2 — PARALLEL CREATIVE DEVELOPMENT
+
+
+Have the storytelling, art direction, cinematography, media and music agents work simultaneously.
+
+
+Produce competing concepts where appropriate.
+
+
+The Creative Director selects the strongest direction.
+
+
+PHASE 3 — PROTOTYPE
+
+
+Build a functional sample featuring:
+
+
+
+- Opening diary scene.
+- One complete destination.
+- Multiple photographs on the same open page.
+- Smooth transitions between photographs.
+- A realistic page-turn.
+- A second destination.
+
+
+
+PHASE 4 — REVIEW
+
+
+The QA agent independently evaluates the prototype.
+
+
+The Creative Director reviews its artistic quality.
+
+
+The team implements corrections before expanding production.
+
+
+PHASE 5 — COMPLETE PRODUCTION
+
+
+
+- Integrate all destinations.
+- Organize actual photographs.
+- Implement music.
+- Complete the film.
+- Optimize the final output.
+
+
+
+PHASE 6 — FINAL QUALITY CONTROL
+
+
+Check the entire film from beginning to end.
+
+
+Deliver a working, polished experience.
+
+
+4. NON-NEGOTIABLE CREATIVE DIRECTION
+
+
+The central idea is a beautiful family travel diary.
+
+
+Visual identity:
+
+
+
+- Warm ivory and parchment.
+- Refined editorial typography.
+- Realistic paper textures.
+- Premium photographic layouts.
+- Natural lighting.
+- Elegant physical page-turns.
+
+
+
+Avoid:
+
+
+
+- Corporate presentations.
+- Airline advertisements.
+- Oversized globes.
+- Excessive flight-route animations.
+- Generic stock imagery.
+- Unnecessary text.
+- Overly dramatic transitions.
+
+
+
+The photographs must remain the emotional centre of the film.
+
+
+5. PROJECT MANAGEMENT AND DOCUMENTATION
+
+
+Maintain the following project artefacts:
+
+
+
+1. MASTER_PROJECT_BRIEF.md
+2. CREATIVE_DIRECTION.md
+3. STORYBOARD.md
+4. PHOTO_INVENTORY.md
+5. VISUAL_DESIGN_SYSTEM.md
+6. MOTION_AND_TRANSITIONS.md
+7. AUDIO_DIRECTION.md
+8. TECHNICAL_ARCHITECTURE.md
+9. AGENT_TASK_TRACKER.md
+10. QA_REPORT.md
+11. FINAL_PRODUCTION_NOTES.md
+
+
+
+Every agent must document its decisions, outputs and outstanding issues.
+
+
+Maintain the existing source code and project assets.
+
+
+Do not overwrite or destroy the existing working version without creating a backup.
+
+
+6. EXECUTION INSTRUCTIONS
+
+
+Start by establishing the multi-agent team and assigning responsibilities.
+
+
+Do not start with another generic video.
+
+
+Do not ask me to approve nine separate proposals.
+
+
+I want the agents to collaborate, challenge each other and present one consolidated creative direction.
+
+
+Then build the working prototype.
+
+
+At the end, report:
+
+
+
+- Which agents were actually spawned.
+- What each agent completed.
+- Which deliverables were created.
+- What was implemented.
+- What remains unfinished.
+- Where the working prototype can be viewed.
+- Whether the final output has passed QA.
+
+
+
+You are operating as an AI production studio, not a single assistant answering a prompt.
+
+
+The quality of the finished experience matters more than the speed of producing another mediocre version.
+

@@ -1,0 +1,3446 @@
+{
+  "agent": "Agent 4 — Photograph & Media Specialist",
+  "scope": "Local media provenance, source capture ordering, dimensions and photographic suitability only.",
+  "overall_status": "MEDIA_REVIEW_COMPLETE_WITH_ACTIONABLE_SELECTION_FIXES",
+  "film_runtime_qa_status": "NOT_TESTED_BY_THIS_AGENT",
+  "inspected_inputs": [
+    "/home/ubuntu/livingdiary/requirements.md",
+    "/home/ubuntu/livingdiary/architecture.md",
+    "/home/ubuntu/livingdiary/docs/ORIGINAL_BRIEF.txt",
+    "/home/ubuntu/livingdiary/docs/LOCAL_ASSET_METADATA.json",
+    "/home/ubuntu/livingdiary/docs/SOURCE_INVENTORY.json",
+    "/tmp/contact2.jpg",
+    "/home/ubuntu/livingdiary/client/src/diary/chapters.ts"
+  ],
+  "visual_review": {
+    "method": "Native read-tool inspection of actual candidate contact sheet followed by individual local derivative reads.",
+    "individual_derivatives_reviewed": 31,
+    "current_chapter_photographs_individually_reviewed": 24,
+    "contact_sheet_is_film_asset": false,
+    "exact_named_locations_verified_from_photo_gps": false
+  },
+  "source_rules": {
+    "allowed_photo_path": "/home/ubuntu/livingdiary/client/public/photos",
+    "preserved_originals_path": "/home/ubuntu/family-travel-film/app/photos",
+    "preserved_optimized_copies_path": "/home/ubuntu/family-travel-film/app/photos-web",
+    "forbidden_checklist_assets_used": false,
+    "stock_or_generated_faces_used": false,
+    "media_modified_by_this_agent": false,
+    "drive_redownload_performed": false,
+    "time_basis": "Source imageMediaMetadata.time; local original EXIF and source byte size disambiguate filename collisions.",
+    "timezone": null,
+    "cross_camera_clock_synchronization_verified": false,
+    "unknown_capture_time_policy": "Keep null and exclude from strictly chronological prototype. Never use Drive upload date or invented midnight.",
+    "location_basis": "Supplied project stop-map date/destination association plus visual scene consistency; exact shooting address unresolved.",
+    "film_text_policy": "Sparse verified destination/date labels only. Inventory scene descriptions are not on-screen captions."
+  },
+  "observed_chapter_data_review": {
+    "snapshot": "The chapters.ts content read during this agent's review; later Story-owner changes are not claimed here.",
+    "chapters": 4,
+    "beats": 12,
+    "photographs": 24,
+    "all_selected_files_exist": true,
+    "all_selected_dimensions_match_local_metadata": true,
+    "all_selected_stamps_match_source_capture_metadata": true,
+    "flattened_left_then_right_order_is_chronological": true,
+    "both_pages_have_original_photo_each_beat": true,
+    "whatsapp_unknown_time_files_selected": false,
+    "required_dark_luggage_home_rejections_selected": false,
+    "physical_turn_behavior_verified": false,
+    "full_frame_rendering_verified": false
+  },
+  "issues": [
+    {
+      "id": "MEDIA-01",
+      "severity": "high",
+      "owner": "Story",
+      "file": "20261011_171703.jpg",
+      "evidence": "Individual derivative visibly contains a large finger obstruction along the lower/left edge of the village facade image.",
+      "action": "Replace the selected NOTL final-beat left photo; do not crop out the obstruction or reconstruct original pixels.",
+      "replacement": {
+        "filename": "20261011_171806.jpg",
+        "src": "/photos/20261011_171806.jpg",
+        "w": 1600,
+        "h": 1329,
+        "stamp": "2026-10-11T17:18:11"
+      },
+      "chronology_preserved": true,
+      "implemented_by_this_agent": false
+    },
+    {
+      "id": "MEDIA-02",
+      "severity": "high",
+      "owner": "Story",
+      "file": "20261016_134443.jpg",
+      "evidence": "Foreground child's face is cut by the original source bottom edge. Contain mounting cannot recover absent source content.",
+      "action": "Replace the selected Bala first-beat left photo with a clean two-adult autumn photograph.",
+      "replacement": {
+        "filename": "20261016_134219.jpg",
+        "src": "/photos/20261016_134219.jpg",
+        "w": 1600,
+        "h": 746,
+        "stamp": "2026-10-16T13:42:20"
+      },
+      "chronology_preserved": true,
+      "implemented_by_this_agent": false
+    },
+    {
+      "id": "MEDIA-03",
+      "severity": "medium",
+      "owner": "Director and Story",
+      "files": [
+        "20261018_190034.jpg",
+        "20261018_190055.jpg"
+      ],
+      "evidence": "The swan/shoreline portrait is soft and cluttered, while the following skyline is close in subject to the earlier skyline. The intermediate beat contains no foreground family member.",
+      "action": "Prefer two Toronto beats with 183325/184539 followed by 190757/191242 rather than padding. If a third scenic-only beat is retained, inspect its real rendered size and justify its duration.",
+      "implemented_by_this_agent": false
+    },
+    {
+      "id": "MEDIA-04",
+      "severity": "constraint",
+      "owner": "Story",
+      "files": [
+        "IMG-20261011-WA0077.jpg",
+        "IMG-20261105-WA0318.jpg",
+        "IMG-20261105-WA0598.jpg"
+      ],
+      "evidence": "Source inventory has no capture timestamp. Messaging/export filename dates are not verified capture dates.",
+      "action": "Keep capture date/time null and defer from the chronological prototype."
+    },
+    {
+      "id": "MEDIA-05",
+      "severity": "constraint",
+      "owner": "Renderer and independent QA",
+      "evidence": "Proportional local derivatives do not prove proportional rendered mounts during motion.",
+      "action": "Inspect all source edges and people during hold, dissolve, subtle motion and curl. Never use cover-style clipping or turn on individual photo changes.",
+      "verified_in_runtime_by_this_agent": false
+    }
+  ],
+  "required_rejections": {
+    "dark_frame": "20261016_015523.jpg",
+    "dark_frame_source_stamp": "2026-10-16T01:55:25",
+    "luggage_sequence": [
+      "20261006_224203.jpg",
+      "20261006_224205.jpg",
+      "20261006_224206.jpg",
+      "20261006_224321.jpg",
+      "20261006_224322.jpg"
+    ],
+    "non_destination_morning_home": "20261011_085337.jpg",
+    "note": "Exclude, never delete preserved sources. 20261012_084539.jpg is instead a backlit sheltered lookout photo and is not identified as home."
+  },
+  "timestamp_examples": [
+    {
+      "filename": "IMG_20261012_090214.jpg",
+      "capture_stamp": "2026-10-12T09:02:10"
+    },
+    {
+      "filename": "IMG_20261012_090216.jpg",
+      "capture_stamp": "2026-10-12T09:02:15"
+    },
+    {
+      "filename": "20261011_171703.jpg",
+      "capture_stamp": "2026-10-11T17:17:11"
+    },
+    {
+      "filename": "20261018_191242.jpg",
+      "capture_stamp": "2026-10-18T19:12:46"
+    }
+  ],
+  "filename_collision": {
+    "filename": "20261011_171914.jpg",
+    "catalogue_times": [
+      "2026-10-11T17:19:14",
+      "2026-10-11T17:19:17"
+    ],
+    "local_original_capture_stamp": "2026-10-11T17:19:14",
+    "local_original_bytes": 2602292,
+    "oriented_original_dimensions": [
+      1716,
+      4000
+    ],
+    "size_matching_source_ids": [
+      "1LlK4Qy6VlFE_jCT92iB-UEfhqI-aF-uE",
+      "1SvPZVpP9SEbzaXzY_HlzMZ2mjsTK8RVu"
+    ],
+    "disambiguation_evidence": "Local full-resolution source EXIF DateTimeOriginal and exact byte-size match."
+  },
+  "audio": {
+    "path": "/home/ubuntu/livingdiary/client/public/music.mp3",
+    "preserved_path": "/home/ubuntu/family-travel-film/app/music.mp3",
+    "bytes": 3810152,
+    "sha256_matches_preserved_copy": true,
+    "duration_seconds_in_supplied_requirements": 158.43,
+    "duration_independently_measured_by_this_agent": false,
+    "composition_rights_and_runtime_synchronization_reviewed": false
+  },
+  "not_tested": [
+    "Continuous runtime animation",
+    "Physical leaf bending and reverse-side photo visibility",
+    "Rendered photo containment",
+    "Pause/resume during a curl",
+    "Music fades and synchronization",
+    "Fullscreen and reduced motion"
+  ],
+  "files_owned_and_written": [
+    "/home/ubuntu/livingdiary/docs/PHOTO_INVENTORY.md",
+    "/home/ubuntu/livingdiary/docs/MEDIA_QA.json"
+  ],
+  "source_catalogue_counts": {
+    "records": 894,
+    "unique_filenames": 750,
+    "mime_type_record_counts": {
+      "image/jpeg": 843,
+      "video/mp4": 51
+    }
+  },
+  "preservation_checks": {
+    "local_photo_count": 77,
+    "all_local_images_decode": true,
+    "all_local_dimensions_match_metadata": true,
+    "all_local_sha256_match_preserved_optimized_copies": true,
+    "all_preserved_originals_match_catalogued_byte_size": true,
+    "all_derivative_dimensions_match_full_frame_proportional_resize": true,
+    "total_preserved_original_bytes": 564255930,
+    "total_local_derivative_bytes": 18916674,
+    "byte_identical_duplicate_local_files": [],
+    "unknown_capture_timestamp_count": 3,
+    "forensic_identity_review_performed": false,
+    "note": "Checks establish media availability and derivative-copy integrity, not rendered photo containment or an independent pre-review checksum of original sources."
+  },
+  "recommended_clean_chapters": [
+    {
+      "id": "niagara-on-the-lake",
+      "date": "2026-10-11",
+      "beats": [
+        {
+          "left": [
+            "20261011_152037.jpg"
+          ],
+          "right": [
+            "20261011_152425.jpg"
+          ]
+        },
+        {
+          "left": [
+            "20261011_154932.jpg"
+          ],
+          "right": [
+            "20261011_160540.jpg"
+          ]
+        },
+        {
+          "left": [
+            "20261011_171806.jpg"
+          ],
+          "right": [
+            "20261011_171915.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niagara-falls",
+      "date": "2026-10-12",
+      "beats": [
+        {
+          "left": [
+            "20261012_085550.jpg"
+          ],
+          "right": [
+            "IMG_20261012_090214.jpg"
+          ]
+        },
+        {
+          "left": [
+            "IMG_20261012_090842.jpg"
+          ],
+          "right": [
+            "20261012_092927.jpg"
+          ]
+        },
+        {
+          "left": [
+            "20261012_094055.jpg"
+          ],
+          "right": [
+            "20261012_114611.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bala-muskoka",
+      "date": "2026-10-16",
+      "beats": [
+        {
+          "left": [
+            "20261016_134219.jpg"
+          ],
+          "right": [
+            "20261016_135330.jpg"
+          ]
+        },
+        {
+          "left": [
+            "20261016_135454.jpg"
+          ],
+          "right": [
+            "20261016_145601.jpg"
+          ]
+        },
+        {
+          "left": [
+            "20261016_152303.jpg"
+          ],
+          "right": [
+            "20261016_153217.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toronto-waterfront",
+      "date": "2026-10-18",
+      "beats": [
+        {
+          "left": [
+            "20261018_183325.jpg"
+          ],
+          "right": [
+            "20261018_184539.jpg"
+          ]
+        },
+        {
+          "left": [
+            "20261018_190757.jpg"
+          ],
+          "right": [
+            "20261018_191242.jpg"
+          ]
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "filename": "20261006_224203.jpg",
+      "src": "/photos/20261006_224203.jpg",
+      "w": 901,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-06T22:42:03",
+      "capture_date": "2026-10-06",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-06",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Exclude: luggage/terminal clutter sequence",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 324297,
+      "local_sha256": "076f685ab4d52df0bafc9eef2a3b39d0fab82a304590426b37e24282d4793697",
+      "preserved_optimized_sha256": "076f685ab4d52df0bafc9eef2a3b39d0fab82a304590426b37e24282d4793697",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261006_224203.jpg",
+      "original_bytes": 3164535,
+      "original_sha256": "1a8f5df1d6aab60f6d4c0587aa4475a18279cca342f490126a3c537b54336388",
+      "oriented_original_w": 2252,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1MR10ftlY0WcXIxQ0icLEEXW_XeCZC31T"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1MR10ftlY0WcXIxQ0icLEEXW_XeCZC31T"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:06 22:42:03"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261006_224205.jpg",
+      "src": "/photos/20261006_224205.jpg",
+      "w": 901,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-06T22:42:05",
+      "capture_date": "2026-10-06",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-06",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Exclude: luggage/terminal clutter sequence",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 294432,
+      "local_sha256": "0bd20445398b5f1126724b4b7483a0c43072e8187dafa3359c733e545e4058c4",
+      "preserved_optimized_sha256": "0bd20445398b5f1126724b4b7483a0c43072e8187dafa3359c733e545e4058c4",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261006_224205.jpg",
+      "original_bytes": 3323980,
+      "original_sha256": "68ba897c660f60a506c0737686856fdde973980f3a92a37d840e5d1148f601de",
+      "oriented_original_w": 2252,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1yATrrfBDJZTE7NYuOVuIvggHYMOmIdhm"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1yATrrfBDJZTE7NYuOVuIvggHYMOmIdhm"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:06 22:42:05"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261006_224206.jpg",
+      "src": "/photos/20261006_224206.jpg",
+      "w": 901,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-06T22:42:07",
+      "capture_date": "2026-10-06",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-06",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Exclude: luggage/terminal clutter sequence",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 398558,
+      "local_sha256": "15c7047cd6e98dfed8d9cddadd24e0e9fd42c1b383ce5ea0a9063b96b51849d8",
+      "preserved_optimized_sha256": "15c7047cd6e98dfed8d9cddadd24e0e9fd42c1b383ce5ea0a9063b96b51849d8",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261006_224206.jpg",
+      "original_bytes": 3447348,
+      "original_sha256": "f442a7be640757ed7707b02880babf475be525df2747706cc54f4a295578b867",
+      "oriented_original_w": 2252,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1MjS8GPN8HCxNgDjTHLqqVGYZvuXdOSyN"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1MjS8GPN8HCxNgDjTHLqqVGYZvuXdOSyN"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:06 22:42:07"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261006_224321.jpg",
+      "src": "/photos/20261006_224321.jpg",
+      "w": 901,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-06T22:43:21",
+      "capture_date": "2026-10-06",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-06",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Exclude: luggage/terminal clutter sequence",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 252021,
+      "local_sha256": "de8c5d073f63c559b953d694f36989795765f9bc310e35dbea62921ade5096ef",
+      "preserved_optimized_sha256": "de8c5d073f63c559b953d694f36989795765f9bc310e35dbea62921ade5096ef",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261006_224321.jpg",
+      "original_bytes": 2728915,
+      "original_sha256": "620320b4b44ba8263b778181a9aa967f6b5b101dbfb52f79c92acef8e7c69ab1",
+      "oriented_original_w": 2252,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "13o_CIIW5DNIVTs5geZO_gEmtZEA8Mhqo"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "13o_CIIW5DNIVTs5geZO_gEmtZEA8Mhqo"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:06 22:43:21"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261006_224322.jpg",
+      "src": "/photos/20261006_224322.jpg",
+      "w": 901,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-06T22:43:23",
+      "capture_date": "2026-10-06",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-06",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Exclude: luggage/terminal clutter sequence",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 232537,
+      "local_sha256": "779766c614361bfb3341367672b750d0ed6e5985a61fd56943e63cf79cdede53",
+      "preserved_optimized_sha256": "779766c614361bfb3341367672b750d0ed6e5985a61fd56943e63cf79cdede53",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261006_224322.jpg",
+      "original_bytes": 2644901,
+      "original_sha256": "8463790e7a2d18bede2b2cccaf40f6d033920b7b85dced0122f4e738fdeaa63f",
+      "oriented_original_w": 2252,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1slv4lMcSb20K_K9iQ8mfInEx0qknu5P3"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1slv4lMcSb20K_K9iQ8mfInEx0qknu5P3"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:06 22:43:23"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_085337.jpg",
+      "src": "/photos/20261011_085337.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T08:53:38",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Exclude: non-destination morning interior",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 135868,
+      "local_sha256": "2f8759761f5488bd8b622fb2cd471eb43004f20b0b2ecaabb24467bc7e5c0f3e",
+      "preserved_optimized_sha256": "2f8759761f5488bd8b622fb2cd471eb43004f20b0b2ecaabb24467bc7e5c0f3e",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_085337.jpg",
+      "original_bytes": 12969640,
+      "original_sha256": "6b2f43a8600a571301e66bb6c8876dd82436243451ff4b50543aa8b91a62d25b",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1KE2dDcVtntS3G6hLycGRvVrGPV_sCN4i"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1KE2dDcVtntS3G6hLycGRvVrGPV_sCN4i"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 08:53:38"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_152037.jpg",
+      "src": "/photos/20261011_152037.jpg",
+      "w": 1600,
+      "h": 900,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-11T15:20:37",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 470510,
+      "local_sha256": "955715347cd8f7ed3176836006aaab022bee780cc89fe80b4ee409881beefa54",
+      "preserved_optimized_sha256": "955715347cd8f7ed3176836006aaab022bee780cc89fe80b4ee409881beefa54",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_152037.jpg",
+      "original_bytes": 18710990,
+      "original_sha256": "1fdd8061bbceb30f1b02e9e19d122526b6086e4d9e3e46a58e6c89c48daeff69",
+      "oriented_original_w": 8160,
+      "oriented_original_h": 4592,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1Qqr2ZuA9YQxx4ZW3QvW_NF6AZ8KBoXPH",
+        "10BfRb_UTNnxU0bKSG7G0UWL4BiWCKVVF"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1Qqr2ZuA9YQxx4ZW3QvW_NF6AZ8KBoXPH",
+        "10BfRb_UTNnxU0bKSG7G0UWL4BiWCKVVF"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 15:20:37"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_152105.jpg",
+      "src": "/photos/20261011_152105.jpg",
+      "w": 1600,
+      "h": 685,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-11T15:21:06",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 372239,
+      "local_sha256": "393b297fd45dcafa73286561ae6fb0e1f89a7eb91ff3238eb020f7e992cb9356",
+      "preserved_optimized_sha256": "393b297fd45dcafa73286561ae6fb0e1f89a7eb91ff3238eb020f7e992cb9356",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_152105.jpg",
+      "original_bytes": 13311919,
+      "original_sha256": "818b5bbbea9064aeebb9f59a3fe9ff41a8102a1a5b4525ad1a34e695d6dfe349",
+      "oriented_original_w": 8160,
+      "oriented_original_h": 3496,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1ImYr__rIhJT4tPFaox4Q6qNDPy_Q6I_r",
+        "1Sl-WVeCau37jYyw0XMPxwKDGFZP7fIe-"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1ImYr__rIhJT4tPFaox4Q6qNDPy_Q6I_r",
+        "1Sl-WVeCau37jYyw0XMPxwKDGFZP7fIe-"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 15:21:06"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_152403.jpg",
+      "src": "/photos/20261011_152403.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T15:24:04",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 486657,
+      "local_sha256": "7566d8f342c14c11dc447d28a3942b45fa1b9f72f89701edf0b8716aaf04b629",
+      "preserved_optimized_sha256": "7566d8f342c14c11dc447d28a3942b45fa1b9f72f89701edf0b8716aaf04b629",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_152403.jpg",
+      "original_bytes": 25171663,
+      "original_sha256": "db37adce253d0cfa33396ce99e91bd81dfe502d2c8e78c73b14ba41d0c47e477",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1wHGm9xbLiSBltyuPYu57YzU1ft9Jc895"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1wHGm9xbLiSBltyuPYu57YzU1ft9Jc895"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 15:24:04"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_152425.jpg",
+      "src": "/photos/20261011_152425.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T15:24:26",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 250460,
+      "local_sha256": "cd691668ab9128287682ec3d3148d2ebfcb9511e9f5c34eb3d24312339cbafa9",
+      "preserved_optimized_sha256": "cd691668ab9128287682ec3d3148d2ebfcb9511e9f5c34eb3d24312339cbafa9",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_152425.jpg",
+      "original_bytes": 12925075,
+      "original_sha256": "20817e4c7ff18cccaecf8b27c929336a3e0a1c435c421cfa467380ba4ed97642",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1OltT2CSX-wU1S2a9MqWho2o5z9JZ6P8U"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1OltT2CSX-wU1S2a9MqWho2o5z9JZ6P8U"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 15:24:26"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_154932.jpg",
+      "src": "/photos/20261011_154932.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T15:49:33",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Usable optional travel-context pick; exact stop unresolved",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 298031,
+      "local_sha256": "5059f44eaea06a7b53f29b48f08c5ad63ef75780e4139bcec5599319dc1546be",
+      "preserved_optimized_sha256": "5059f44eaea06a7b53f29b48f08c5ad63ef75780e4139bcec5599319dc1546be",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_154932.jpg",
+      "original_bytes": 16556110,
+      "original_sha256": "553bfed71f1d763adbc76aa721f3d9b0e9c8d50a85049c820639aef4602b3610",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1QDmS96Xqdl3pWdnx_Ar-F9n-B6BRfWA8"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1QDmS96Xqdl3pWdnx_Ar-F9n-B6BRfWA8"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 15:49:33"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_154947.jpg",
+      "src": "/photos/20261011_154947.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T15:49:48",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 314873,
+      "local_sha256": "c5c0cce4805eed2390d651f8f39d79a2fe1be7ec9977ffe340b1702355676309",
+      "preserved_optimized_sha256": "c5c0cce4805eed2390d651f8f39d79a2fe1be7ec9977ffe340b1702355676309",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_154947.jpg",
+      "original_bytes": 17475321,
+      "original_sha256": "43b5646a411c40c86fcc68bcdcef866b02d8ff604013d8af4e3696426a594ebf",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1sZM2BWFyqCK9T1Imtw-GwFt8-wuCsGyU"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1sZM2BWFyqCK9T1Imtw-GwFt8-wuCsGyU"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 15:49:48"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_155001.jpg",
+      "src": "/photos/20261011_155001.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T15:50:02",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 273152,
+      "local_sha256": "9972089c08f93e459316d5f83314632d1c0809e4a6d2bf1d03a04b1547eb9ade",
+      "preserved_optimized_sha256": "9972089c08f93e459316d5f83314632d1c0809e4a6d2bf1d03a04b1547eb9ade",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_155001.jpg",
+      "original_bytes": 15088108,
+      "original_sha256": "a53b4eb21212aa9095eeabce284aa775e336a15f31a886391a8523e658573ab4",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1ztzdG5p4Ie1wrT-6xHgtEj2tUDyoFfNh"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1ztzdG5p4Ie1wrT-6xHgtEj2tUDyoFfNh"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 15:50:02"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_160403.jpg",
+      "src": "/photos/20261011_160403.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T16:04:04",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 333143,
+      "local_sha256": "fe77d9e7654c30b94faf6c4b558ca57760fc490c34d75e844006d1e2139c031f",
+      "preserved_optimized_sha256": "fe77d9e7654c30b94faf6c4b558ca57760fc490c34d75e844006d1e2139c031f",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_160403.jpg",
+      "original_bytes": 15759901,
+      "original_sha256": "d4ece8f3deb6c4a98b859e4e73b2aae602e07b285230acefcb903ff29f593420",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1cqZd1_uofp7k84LIZqCarCDXH9MofOfp"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1cqZd1_uofp7k84LIZqCarCDXH9MofOfp"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 16:04:04"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_160432.jpg",
+      "src": "/photos/20261011_160432.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T16:04:32",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 320237,
+      "local_sha256": "28e9983c1a076feff7375f3047101205799d0f603ea55a6d9ea2758486c66a23",
+      "preserved_optimized_sha256": "28e9983c1a076feff7375f3047101205799d0f603ea55a6d9ea2758486c66a23",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_160432.jpg",
+      "original_bytes": 17994851,
+      "original_sha256": "20814c4e17b38a930bae9322c4676143821f637e04ba4873a7c12b0cdbc4928a",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1D1OFfyVdOFQq2BDB8agAvlUT6-18kOMe"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1D1OFfyVdOFQq2BDB8agAvlUT6-18kOMe"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 16:04:32"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_160540.jpg",
+      "src": "/photos/20261011_160540.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T16:05:40",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 249127,
+      "local_sha256": "37bcf78de3c6c87f718b0271a387a59b9c173294d975b68cb4d210de8ba52283",
+      "preserved_optimized_sha256": "37bcf78de3c6c87f718b0271a387a59b9c173294d975b68cb4d210de8ba52283",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_160540.jpg",
+      "original_bytes": 8910308,
+      "original_sha256": "c3a8d2c7fd446d192b5b1a3085501c6d7bbaa8b7b88115a1e974d6006dc77c11",
+      "oriented_original_w": 3700,
+      "oriented_original_h": 7936,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1PwMVgbWCPbOtMd3keZm8K0iNnI-Z0qGl"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1PwMVgbWCPbOtMd3keZm8K0iNnI-Z0qGl"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 16:05:40"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_165617.jpg",
+      "src": "/photos/20261011_165617.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T16:56:18",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: clean or distinct scene; respect source chronology",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 171322,
+      "local_sha256": "2ce21e00b384729742607e0ae4e2d36f5a327e21cdc46540e1de913f5902964f",
+      "preserved_optimized_sha256": "2ce21e00b384729742607e0ae4e2d36f5a327e21cdc46540e1de913f5902964f",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_165617.jpg",
+      "original_bytes": 4240839,
+      "original_sha256": "724f0c1b4ea21765d1dd6ff57a3ff0487e0b669c9cff3d91342bce6a40b6865e",
+      "oriented_original_w": 3700,
+      "oriented_original_h": 7936,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1U7hxz9WnSmZs4RBX-S0fGBASaEAXnUQ7"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1U7hxz9WnSmZs4RBX-S0fGBASaEAXnUQ7"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 16:56:18"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_171703.jpg",
+      "src": "/photos/20261011_171703.jpg",
+      "w": 1600,
+      "h": 695,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-11T17:17:11",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reject: visible finger obstruction",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 313735,
+      "local_sha256": "98d5f1106a2a6d2617550edad3a19c14ea542ef2aa86abe2760aa346d4e37a10",
+      "preserved_optimized_sha256": "98d5f1106a2a6d2617550edad3a19c14ea542ef2aa86abe2760aa346d4e37a10",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_171703.jpg",
+      "original_bytes": 9251862,
+      "original_sha256": "eb4c3ee640361e21fc43c9c28aef4ba7c5ae0137d6712f330254aa00e5122909",
+      "oriented_original_w": 6480,
+      "oriented_original_h": 2816,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1fm4JzlG0F2NGuO843TslRR1KemNwPmDX"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1fm4JzlG0F2NGuO843TslRR1KemNwPmDX"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 17:17:11"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_171806.jpg",
+      "src": "/photos/20261011_171806.jpg",
+      "w": 1600,
+      "h": 1329,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-11T17:18:11",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 550956,
+      "local_sha256": "0608b24b0f17d4144c19973679b59d46692e3f90d0cdbcb09ec67a0af5a9faeb",
+      "preserved_optimized_sha256": "0608b24b0f17d4144c19973679b59d46692e3f90d0cdbcb09ec67a0af5a9faeb",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_171806.jpg",
+      "original_bytes": 7629323,
+      "original_sha256": "3f5c834ca4bd9596b2bcdb760d2def381f72d84a65759b874b12456c12aa4c02",
+      "oriented_original_w": 4720,
+      "oriented_original_h": 3920,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1ippTNv1KYNBtcj98EQAJTZHvXPxYc9ur"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1ippTNv1KYNBtcj98EQAJTZHvXPxYc9ur"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 17:18:11"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_171842.jpg",
+      "src": "/photos/20261011_171842.jpg",
+      "w": 685,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T17:18:42",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 302188,
+      "local_sha256": "8da05bd30b779c1d65876cfa2d2abc6cd6351a1404ba22b79f0eab593e437550",
+      "preserved_optimized_sha256": "8da05bd30b779c1d65876cfa2d2abc6cd6351a1404ba22b79f0eab593e437550",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_171842.jpg",
+      "original_bytes": 10316703,
+      "original_sha256": "5065ae44619b15a7e62225ca0d696413c23de62ec47aff0434a50c36a4be369e",
+      "oriented_original_w": 3496,
+      "oriented_original_h": 8160,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1Ar1VrnU2FYNjY0nY5kaQOwHHPe3a1d7M",
+        "1LZ-ru9bW0dE5KHqXnM76BmLGSAbBO0ol"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1Ar1VrnU2FYNjY0nY5kaQOwHHPe3a1d7M",
+        "1LZ-ru9bW0dE5KHqXnM76BmLGSAbBO0ol"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 17:18:42"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_171914.jpg",
+      "src": "/photos/20261011_171914.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T17:19:14",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 208166,
+      "local_sha256": "be595a3c8512d2ae89a1cc436416e9e9f6cd57e88d206fcfbee84c6397dfc541",
+      "preserved_optimized_sha256": "be595a3c8512d2ae89a1cc436416e9e9f6cd57e88d206fcfbee84c6397dfc541",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_171914.jpg",
+      "original_bytes": 2602292,
+      "original_sha256": "5c4a37d932566a5b06fcd12ec9e370306c5e19f0be27819dba7f0b0975e6bc0a",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "14MpvQmPHlYX44PLA7pGTsYNCBiLro3la",
+        "1LlK4Qy6VlFE_jCT92iB-UEfhqI-aF-uE",
+        "1SvPZVpP9SEbzaXzY_HlzMZ2mjsTK8RVu"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1LlK4Qy6VlFE_jCT92iB-UEfhqI-aF-uE",
+        "1SvPZVpP9SEbzaXzY_HlzMZ2mjsTK8RVu"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 17:19:14",
+        "2026:10:11 17:19:17"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_171915.jpg",
+      "src": "/photos/20261011_171915.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-11T17:19:15",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 317553,
+      "local_sha256": "083f9fc4ff8dae23ee936b42a3a55f99744028c2288cf2ac0e5935e4b5bcb6c6",
+      "preserved_optimized_sha256": "083f9fc4ff8dae23ee936b42a3a55f99744028c2288cf2ac0e5935e4b5bcb6c6",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_171915.jpg",
+      "original_bytes": 3186518,
+      "original_sha256": "7bbe36bafa994e3989aa5daf495ec8755b87ca3c679de444ff4c2f4b46c77eb9",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1ltAVbVbgANbdILYq-LlqNQiuY6zPpRIf",
+        "1KK-4RvUSsSf5hHi3BApDWZCr3VgnhNbz"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1ltAVbVbgANbdILYq-LlqNQiuY6zPpRIf",
+        "1KK-4RvUSsSf5hHi3BApDWZCr3VgnhNbz"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 17:19:15"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261011_171923.jpg",
+      "src": "/photos/20261011_171923.jpg",
+      "w": 1600,
+      "h": 1385,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-11T17:19:28",
+      "capture_date": "2026-10-11",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara-on-the-Lake",
+      "exact_location_verified": false,
+      "suitability": "Reserve: clean or distinct scene; respect source chronology",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 537890,
+      "local_sha256": "53967c597a2dde3796170fb92cfa7ef2a9092a30cfe1d48b76f23158a19ffc71",
+      "preserved_optimized_sha256": "53967c597a2dde3796170fb92cfa7ef2a9092a30cfe1d48b76f23158a19ffc71",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261011_171923.jpg",
+      "original_bytes": 7099413,
+      "original_sha256": "c5d0b9f446f0e3c0f21bc725859bea7af93b7d8589823133e66d6de7efda7808",
+      "oriented_original_w": 4528,
+      "oriented_original_h": 3920,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "17kXSYxfZHO6KOf9Yl2fLMR8gsBMlmcY4"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "17kXSYxfZHO6KOf9Yl2fLMR8gsBMlmcY4"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:11 17:19:28"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_084539.jpg",
+      "src": "/photos/20261012_084539.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T08:45:39",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Omit: backlit sheltered lookout; not identified as home",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 141796,
+      "local_sha256": "00eaab45e2ec244916094b744334a05649cae4853c2a2b4d93da12048f29b966",
+      "preserved_optimized_sha256": "00eaab45e2ec244916094b744334a05649cae4853c2a2b4d93da12048f29b966",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_084539.jpg",
+      "original_bytes": 13729128,
+      "original_sha256": "0b2e9259f626f7280c29dbe7f0cede62575e2f0b3f12ed24bf3387f08174067a",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "17F23poJ6YjKdCjDXRK0WAowsb4Y9gra-"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "17F23poJ6YjKdCjDXRK0WAowsb4Y9gra-"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 08:45:39"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_085550.jpg",
+      "src": "/photos/20261012_085550.jpg",
+      "w": 1600,
+      "h": 746,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-12T08:55:51",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 295868,
+      "local_sha256": "7d5b5610fde3240fc04b3d0793c2ff804b5340b0ac238bf5f5ca935003d92b2e",
+      "preserved_optimized_sha256": "7d5b5610fde3240fc04b3d0793c2ff804b5340b0ac238bf5f5ca935003d92b2e",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_085550.jpg",
+      "original_bytes": 16335446,
+      "original_sha256": "c006b7074bc983d8a471b76674ba2bb724700161a13564cea6b923412b259c4c",
+      "oriented_original_w": 12000,
+      "oriented_original_h": 5596,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1fQmh95hp8Vc4gKwu3BS5HSr1QyuiZqdv"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1fQmh95hp8Vc4gKwu3BS5HSr1QyuiZqdv"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 08:55:51"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_092858.jpg",
+      "src": "/photos/20261012_092858.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T09:28:58",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 258505,
+      "local_sha256": "35ecabd9279ae23cbafb9f8a0030598620ea614f473809ad6f4505f3d35b23c8",
+      "preserved_optimized_sha256": "35ecabd9279ae23cbafb9f8a0030598620ea614f473809ad6f4505f3d35b23c8",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_092858.jpg",
+      "original_bytes": 7178112,
+      "original_sha256": "4e05dce9c313d9e88f471b739d0e7da542af8b411afacb79f3f730c8911e335d",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "15ZVCxsma2RH-XqKUrKzV5mKbRLxSH2UI"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "15ZVCxsma2RH-XqKUrKzV5mKbRLxSH2UI"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 09:28:58"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_092900.jpg",
+      "src": "/photos/20261012_092900.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T09:29:00",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 273464,
+      "local_sha256": "2eaf9bc8e15dcf4ad2295430056f75c274048cfd98081773791fe02907bb19b5",
+      "preserved_optimized_sha256": "2eaf9bc8e15dcf4ad2295430056f75c274048cfd98081773791fe02907bb19b5",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_092900.jpg",
+      "original_bytes": 7430731,
+      "original_sha256": "c553d723a94079f1e2d44b0d16f1025cc155361db3ee7c65c76d3f34955349b9",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1921csrX_3APZR640LztLBCPkG7qhPXI5"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1921csrX_3APZR640LztLBCPkG7qhPXI5"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 09:29:00"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_092927.jpg",
+      "src": "/photos/20261012_092927.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T09:29:28",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 188739,
+      "local_sha256": "a6a8f17b814303a793e2a73359e5c2eae5bbebbcb038863830a2c7702e25de05",
+      "preserved_optimized_sha256": "a6a8f17b814303a793e2a73359e5c2eae5bbebbcb038863830a2c7702e25de05",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_092927.jpg",
+      "original_bytes": 12416379,
+      "original_sha256": "ab0a930f246840bf0328b29d128d1e5253f1d4ec4972f53a5658069c7f2c1a3e",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1IbZScNYzWlppd6t77sL9LItIz5XpH9JE"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1IbZScNYzWlppd6t77sL9LItIz5XpH9JE"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 09:29:28"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_094055.jpg",
+      "src": "/photos/20261012_094055.jpg",
+      "w": 1600,
+      "h": 746,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-12T09:40:55",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 337374,
+      "local_sha256": "8d690455a54ffb795560302fbbd7874718f64a557aeb821764915dd30904997f",
+      "preserved_optimized_sha256": "8d690455a54ffb795560302fbbd7874718f64a557aeb821764915dd30904997f",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_094055.jpg",
+      "original_bytes": 20075018,
+      "original_sha256": "a5e280932ac1b4ba87ebdf3302a5e09aa559165e8ce20af50240e602f4e7f80d",
+      "oriented_original_w": 12000,
+      "oriented_original_h": 5596,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1qx7malUTpOUKsDcLbyk3tw7IETAwMZTz"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1qx7malUTpOUKsDcLbyk3tw7IETAwMZTz"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 09:40:55"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_114611.jpg",
+      "src": "/photos/20261012_114611.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T11:46:12",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 195776,
+      "local_sha256": "1e9bff17b378453356fab2e55037530d98775df55de95f35e79c3436d47b76cc",
+      "preserved_optimized_sha256": "1e9bff17b378453356fab2e55037530d98775df55de95f35e79c3436d47b76cc",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_114611.jpg",
+      "original_bytes": 13415348,
+      "original_sha256": "7e6c3e072e955f32562788e4520e34fc3a505ffc031e961b6a92ce52b1ab97f7",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "10_h1Q6LSEjC1eaHjU2F5AR5hARBj1x0t"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "10_h1Q6LSEjC1eaHjU2F5AR5hARBj1x0t"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 11:46:12"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_114647.jpg",
+      "src": "/photos/20261012_114647.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T11:46:48",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 279175,
+      "local_sha256": "b234763d0db26d230480f5935e73de54742ce808a17b810fdbda311cdf943173",
+      "preserved_optimized_sha256": "b234763d0db26d230480f5935e73de54742ce808a17b810fdbda311cdf943173",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_114647.jpg",
+      "original_bytes": 15973892,
+      "original_sha256": "d0515ee6b60b3cbe7f4e0cef8992a80c2f89231321654bc404cca23bfa21d84b",
+      "oriented_original_w": 5596,
+      "oriented_original_h": 12000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1vZfil0nlxYEeli2ZFECuGnn0KuL6o6mQ"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1vZfil0nlxYEeli2ZFECuGnn0KuL6o6mQ"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 11:46:48"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_204004(0).jpg",
+      "src": "/photos/20261012_204004(0).jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T20:40:04",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Defer: evening decor/indoor scene attribution unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 130856,
+      "local_sha256": "0706eeeb46d2d948ba54a5b0ce0e96b37d999920b3e8507a4e03fe46f6cbf8f7",
+      "preserved_optimized_sha256": "0706eeeb46d2d948ba54a5b0ce0e96b37d999920b3e8507a4e03fe46f6cbf8f7",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_204004(0).jpg",
+      "original_bytes": 2343489,
+      "original_sha256": "25de598ff35b14be40ea23b439c6df7886b366a1a0813a0c0324c365f8cf786b",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "14OVX6cDLc0P8QOiInBWwi5VGc2Ym5oK0",
+        "15qcacjXx0vVSy56TUeREKGj54HWotmbd"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "14OVX6cDLc0P8QOiInBWwi5VGc2Ym5oK0",
+        "15qcacjXx0vVSy56TUeREKGj54HWotmbd"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 20:40:04"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_204005.jpg",
+      "src": "/photos/20261012_204005.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T20:40:05",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Defer: evening decor/indoor scene attribution unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 187799,
+      "local_sha256": "ceab3875a53c594826917917ae1188386cc68214489872f7905a9ce6d1bcb8ef",
+      "preserved_optimized_sha256": "ceab3875a53c594826917917ae1188386cc68214489872f7905a9ce6d1bcb8ef",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_204005.jpg",
+      "original_bytes": 1355599,
+      "original_sha256": "d23c186a1e4a43474d6ee629b2cb1c3eaf3f4c04541f9770c9e248e9cd59d95b",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1bnbtIDN-bKSTGoI0k-0FPQ7pFH9s2KoG",
+        "1SqCBEkioPv5rl2CQ5T8SL0jPPu0DTbjt"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1bnbtIDN-bKSTGoI0k-0FPQ7pFH9s2KoG",
+        "1SqCBEkioPv5rl2CQ5T8SL0jPPu0DTbjt"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 20:40:05"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_204006.jpg",
+      "src": "/photos/20261012_204006.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T20:40:06",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Defer: evening decor/indoor scene attribution unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 153533,
+      "local_sha256": "f12243b0ebe3439d3f1bae5e4eb383746c12b71babb3c60e2c110a50fb895d8f",
+      "preserved_optimized_sha256": "f12243b0ebe3439d3f1bae5e4eb383746c12b71babb3c60e2c110a50fb895d8f",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_204006.jpg",
+      "original_bytes": 1165752,
+      "original_sha256": "da971032113eda1998516db1904c09b8be924afc69c025cba337197c07852702",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1dKJ9OPL9viP4fkHCfjJepPz0_rMclrks",
+        "1altpzBnTtO3WO3sg3zSXxlQM0j_IAitB"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1dKJ9OPL9viP4fkHCfjJepPz0_rMclrks",
+        "1altpzBnTtO3WO3sg3zSXxlQM0j_IAitB"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 20:40:06"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261012_212501.jpg",
+      "src": "/photos/20261012_212501.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T21:25:01",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Defer: evening decor/indoor scene attribution unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 210431,
+      "local_sha256": "05ab9ba294a82244cb1f804ccc7956ede9eea096873e6c5d9df40f0b0e60d584",
+      "preserved_optimized_sha256": "05ab9ba294a82244cb1f804ccc7956ede9eea096873e6c5d9df40f0b0e60d584",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261012_212501.jpg",
+      "original_bytes": 2460848,
+      "original_sha256": "083a997145f6ccffc28836bf38f9a8d2f7be81887915c81dd45a8647126c9b49",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "18WjGm9rxvcY0w7R9fMEWeL29ucvTIyEr",
+        "1iKQ7GsEmcaiqR3GFuDeFr0uWNUfYAopy"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "18WjGm9rxvcY0w7R9fMEWeL29ucvTIyEr",
+        "1iKQ7GsEmcaiqR3GFuDeFr0uWNUfYAopy"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 21:25:01"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_015523.jpg",
+      "src": "/photos/20261016_015523.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T01:55:25",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reject: near-black unreadable frame",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 43662,
+      "local_sha256": "d2f49e78a89fbb1bfc5bda8039e1b0391e850c9a99319ea92b49aa7a2d054a52",
+      "preserved_optimized_sha256": "d2f49e78a89fbb1bfc5bda8039e1b0391e850c9a99319ea92b49aa7a2d054a52",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_015523.jpg",
+      "original_bytes": 2089761,
+      "original_sha256": "15d4d3ad15863ca2a18d013f7c531341bca85ba22419ff05ae0d4703eab847c4",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1A5P8zpSV0wcRLgDp5w4LX5IJuJmX_LfU",
+        "1MnhbVYDbTbcT-uXgrYlJ7Mo4nXBOerkv"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1A5P8zpSV0wcRLgDp5w4LX5IJuJmX_LfU",
+        "1MnhbVYDbTbcT-uXgrYlJ7Mo4nXBOerkv"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 01:55:25"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_134219.jpg",
+      "src": "/photos/20261016_134219.jpg",
+      "w": 1600,
+      "h": 746,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-16T13:42:20",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 272251,
+      "local_sha256": "0152f50aee77c9a7c1ef582b016a14233c7d4888e0a62173ddffb9412239c145",
+      "preserved_optimized_sha256": "0152f50aee77c9a7c1ef582b016a14233c7d4888e0a62173ddffb9412239c145",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_134219.jpg",
+      "original_bytes": 13566836,
+      "original_sha256": "6600ba0857bf09f24e167ca912dee6577aecab3088e0ee79b27f52c9ac345e85",
+      "oriented_original_w": 12000,
+      "oriented_original_h": 5596,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1clKcZI62jLArmXAXY4TBxnSWwrikfp08"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1clKcZI62jLArmXAXY4TBxnSWwrikfp08"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 13:42:20"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_134443.jpg",
+      "src": "/photos/20261016_134443.jpg",
+      "w": 1600,
+      "h": 747,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-16T13:44:43",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reject: foreground child source cutoff",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 131160,
+      "local_sha256": "e6e8f5266807911a3cb0725aff9b20cd8797f6319619817d3eb30b954f235cc1",
+      "preserved_optimized_sha256": "e6e8f5266807911a3cb0725aff9b20cd8797f6319619817d3eb30b954f235cc1",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_134443.jpg",
+      "original_bytes": 4818125,
+      "original_sha256": "6fb3b9e76f39d5a814701e2c7205923ef69eaa8d11606240e1ae0852691f7678",
+      "oriented_original_w": 3968,
+      "oriented_original_h": 1852,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1bU0TZl9n2-qoACQQvOYeLch6V6E0PywR"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1bU0TZl9n2-qoACQQvOYeLch6V6E0PywR"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 13:44:43"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_134505.jpg",
+      "src": "/photos/20261016_134505.jpg",
+      "w": 1600,
+      "h": 746,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-16T13:45:05",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 210368,
+      "local_sha256": "463d41c4a7e617a3e5ea7c1a829e4e99b7613e69fdecc3235bbfc59634189a79",
+      "preserved_optimized_sha256": "463d41c4a7e617a3e5ea7c1a829e4e99b7613e69fdecc3235bbfc59634189a79",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_134505.jpg",
+      "original_bytes": 8282833,
+      "original_sha256": "d6b0e73c02266c308c2f21de3154dc62716ceb503cac169887c5fe1ad1d7f148",
+      "oriented_original_w": 7936,
+      "oriented_original_h": 3700,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1IOhTyCsqYxHln5a8-1jLb_MGt8MxeyQt"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1IOhTyCsqYxHln5a8-1jLb_MGt8MxeyQt"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 13:45:05"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_134713.jpg",
+      "src": "/photos/20261016_134713.jpg",
+      "w": 747,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T13:47:13",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 163349,
+      "local_sha256": "80ae6ed9ea40bcc8657213c8db342d734a183a794ef0adbed3680ea018c26efb",
+      "preserved_optimized_sha256": "80ae6ed9ea40bcc8657213c8db342d734a183a794ef0adbed3680ea018c26efb",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_134713.jpg",
+      "original_bytes": 4997575,
+      "original_sha256": "58d6e2239b1f8f2d252af53493751012c96aa2ecbef3770900d4bded427d8ed4",
+      "oriented_original_w": 1868,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1R7SUY7lksIs4VVa91zkM2n_Fzk1TOXld"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1R7SUY7lksIs4VVa91zkM2n_Fzk1TOXld"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 13:47:13"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_134938.jpg",
+      "src": "/photos/20261016_134938.jpg",
+      "w": 1600,
+      "h": 747,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-16T13:49:38",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: clean or distinct scene; respect source chronology",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 191092,
+      "local_sha256": "b74e01bb4411d69bed0f3b3a9d520df7948235e5079ea48ceb72d4edaffbb8b9",
+      "preserved_optimized_sha256": "b74e01bb4411d69bed0f3b3a9d520df7948235e5079ea48ceb72d4edaffbb8b9",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_134938.jpg",
+      "original_bytes": 5001458,
+      "original_sha256": "8cec89b813bfb2f0ebca06b3a06e77e6d890eb7a4e63f61495c9ae888c00c450",
+      "oriented_original_w": 4000,
+      "oriented_original_h": 1868,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1edjeJnnhfR9UPaS74f9SHS4g6jQR-3ay"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1edjeJnnhfR9UPaS74f9SHS4g6jQR-3ay"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 13:49:38"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_135330.jpg",
+      "src": "/photos/20261016_135330.jpg",
+      "w": 747,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T13:53:31",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 275204,
+      "local_sha256": "9029000b5f98b66b38f95097f2174f55bb8a17b3c85ffcb1f25eb93b48f8d0e5",
+      "preserved_optimized_sha256": "9029000b5f98b66b38f95097f2174f55bb8a17b3c85ffcb1f25eb93b48f8d0e5",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_135330.jpg",
+      "original_bytes": 7010639,
+      "original_sha256": "b5f8f7e1cd19ec008b47da387649f245cc1528600878f073363fd60e0b3510cc",
+      "oriented_original_w": 1868,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1SObjnilHcjWk_ojMuNO5MZ6pD3gIP_Ax"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1SObjnilHcjWk_ojMuNO5MZ6pD3gIP_Ax"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 13:53:31"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_135454.jpg",
+      "src": "/photos/20261016_135454.jpg",
+      "w": 747,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T13:54:54",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 311054,
+      "local_sha256": "c363177ed983780a6c83992cbb7ebf296a2a23af5708bdde7d66ff609e83ebea",
+      "preserved_optimized_sha256": "c363177ed983780a6c83992cbb7ebf296a2a23af5708bdde7d66ff609e83ebea",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_135454.jpg",
+      "original_bytes": 7526081,
+      "original_sha256": "633b100e63d00ef7cfddee1924b8c39ed22a30fecd1e656896a96201bde300a2",
+      "oriented_original_w": 1868,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1ISKN-U0cEnrmJnLUBPRp6e_ku11h_x0y"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1ISKN-U0cEnrmJnLUBPRp6e_ku11h_x0y"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 13:54:54"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_145601.jpg",
+      "src": "/photos/20261016_145601.jpg",
+      "w": 747,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T14:56:01",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 172515,
+      "local_sha256": "1c54381849444501f6b3af9b91b8d3e91b8a4abfcae2f983832dd1edb310f136",
+      "preserved_optimized_sha256": "1c54381849444501f6b3af9b91b8d3e91b8a4abfcae2f983832dd1edb310f136",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_145601.jpg",
+      "original_bytes": 5054390,
+      "original_sha256": "ecd034633a64418364049a9e4334591db5c70bf08650d4fdc06cfa7191637056",
+      "oriented_original_w": 1868,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1clTm0cgNGtRcQRQYmAYkKApjYX8WJP7Z"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1clTm0cgNGtRcQRQYmAYkKApjYX8WJP7Z"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 14:56:01"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_152156.jpg",
+      "src": "/photos/20261016_152156.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T15:21:56",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 414214,
+      "local_sha256": "cfd4aaa96d43da8034f06c664b2b8697f99a13f46dd453f61add7fe70ed64d9f",
+      "preserved_optimized_sha256": "cfd4aaa96d43da8034f06c664b2b8697f99a13f46dd453f61add7fe70ed64d9f",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_152156.jpg",
+      "original_bytes": 7754086,
+      "original_sha256": "6ed0d1698fbb997139c45e006a235931bb6e3340d4a49f8fbf84bca1a7071585",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1N-nZ7SpxzkyAvKMtNog-nEfzrWJmqmH-",
+        "10y5H8X7ydwDW2f03_15gqhM6ZneMiHky"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1N-nZ7SpxzkyAvKMtNog-nEfzrWJmqmH-",
+        "10y5H8X7ydwDW2f03_15gqhM6ZneMiHky"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:21:56"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_152220.jpg",
+      "src": "/photos/20261016_152220.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T15:22:21",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 225299,
+      "local_sha256": "c54382f95755fecf9d1da6c89c22995360a4da04446cea4f8133e8fdef1fc8ac",
+      "preserved_optimized_sha256": "c54382f95755fecf9d1da6c89c22995360a4da04446cea4f8133e8fdef1fc8ac",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_152220.jpg",
+      "original_bytes": 6108285,
+      "original_sha256": "825a2afaa664407b25378a1e27cf08669374c87c85495c68573a7b68dfa20b7d",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1ZJOVIm-FSydoluZEuxHVqtF9r5Cmihuy",
+        "1PdtPkBY5O-yNRfcJl48K10kvWIIX3F58"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1ZJOVIm-FSydoluZEuxHVqtF9r5Cmihuy",
+        "1PdtPkBY5O-yNRfcJl48K10kvWIIX3F58"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:22:21"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_152303.jpg",
+      "src": "/photos/20261016_152303.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T15:23:03",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 191932,
+      "local_sha256": "fc37303719e1c19c3d5836aad6762330cb7a26c4e8bada8ffae6752c9c9b78f2",
+      "preserved_optimized_sha256": "fc37303719e1c19c3d5836aad6762330cb7a26c4e8bada8ffae6752c9c9b78f2",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_152303.jpg",
+      "original_bytes": 5842195,
+      "original_sha256": "8714d31a8e134127377e9db251f98090189650a563f340bee6547cb803a4edf4",
+      "oriented_original_w": 2736,
+      "oriented_original_h": 3648,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1XRtrgIogZmSKgbuRyyrEJYWsTekHDu0t",
+        "1Q9YQf82ueTeeJpOjR0vbCNAe1hl3u8fN"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1XRtrgIogZmSKgbuRyyrEJYWsTekHDu0t",
+        "1Q9YQf82ueTeeJpOjR0vbCNAe1hl3u8fN"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:23:03"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_152335.jpg",
+      "src": "/photos/20261016_152335.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T15:23:36",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 270866,
+      "local_sha256": "9ea189edf91167a5387a6c99f5457f6dd3c0c7be966aba67fc09607786fa2d27",
+      "preserved_optimized_sha256": "9ea189edf91167a5387a6c99f5457f6dd3c0c7be966aba67fc09607786fa2d27",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_152335.jpg",
+      "original_bytes": 5543087,
+      "original_sha256": "9e61d3fd37924446db0bc8433ca7c33032fd90eceb12050edb6a9b5b3e26a19c",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1bQyhycu-0XXbUBVH9muq0eDxgXZ97yug",
+        "1zLPlnF1VlKyj3pcJqRkKYzFWJYyP8uLC"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1bQyhycu-0XXbUBVH9muq0eDxgXZ97yug",
+        "1zLPlnF1VlKyj3pcJqRkKYzFWJYyP8uLC"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:23:36"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_152336.jpg",
+      "src": "/photos/20261016_152336.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T15:23:37",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 273875,
+      "local_sha256": "39e3c1799ce37352361014197897faa65551080c16a26a87602b5b28a446aa87",
+      "preserved_optimized_sha256": "39e3c1799ce37352361014197897faa65551080c16a26a87602b5b28a446aa87",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_152336.jpg",
+      "original_bytes": 5611548,
+      "original_sha256": "652aadbf2373bfb70e267b5fc357a2b22f7aa408e0458ca8d66c4d06f75deba2",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1I21t22MKisyXnzLqKvqFcr4DaYDbrITq",
+        "1h8DuxovDLetFpUANvUE-TIOIX1xGRrED"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1I21t22MKisyXnzLqKvqFcr4DaYDbrITq",
+        "1h8DuxovDLetFpUANvUE-TIOIX1xGRrED"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:23:37"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_152422.jpg",
+      "src": "/photos/20261016_152422.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T15:24:22",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 268392,
+      "local_sha256": "98de4b659ebc00e5d81c6318057d24ca38540279f852b0922b4b50e5d7cc2145",
+      "preserved_optimized_sha256": "98de4b659ebc00e5d81c6318057d24ca38540279f852b0922b4b50e5d7cc2145",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_152422.jpg",
+      "original_bytes": 6620092,
+      "original_sha256": "cdc544cd0123e19ef1db57107b44538d1eab5ca2fca5784cfe0adbffcbcfab55",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1ZLlEexDJCicXFVp6zsbFtKNMT8RxwCSh",
+        "1xlD4D63LovsumXBFpJeiBGss5ZBJw7Q9"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1ZLlEexDJCicXFVp6zsbFtKNMT8RxwCSh",
+        "1xlD4D63LovsumXBFpJeiBGss5ZBJw7Q9"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:24:22"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_152448.jpg",
+      "src": "/photos/20261016_152448.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T15:24:48",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 262875,
+      "local_sha256": "4e05820518d3c0cff1db8bf74a91f06aec4280064f443d3876c1b764d61a3ad6",
+      "preserved_optimized_sha256": "4e05820518d3c0cff1db8bf74a91f06aec4280064f443d3876c1b764d61a3ad6",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_152448.jpg",
+      "original_bytes": 6572890,
+      "original_sha256": "f435536e30327c60039db9175fa4ad28b311ca84ba14f7ffe8ff0c92f1dff5f4",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1NvJAvdz1Ji_OxDdAiVfebd_wCaPaU3M2",
+        "1NIhA630MU8qlZfayGEtldZw3dipIH3fx"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1NvJAvdz1Ji_OxDdAiVfebd_wCaPaU3M2",
+        "1NIhA630MU8qlZfayGEtldZw3dipIH3fx"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:24:48"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_152457.jpg",
+      "src": "/photos/20261016_152457.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T15:24:58",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 271874,
+      "local_sha256": "cc901e5b237b781720fa104b75db07987adadbc48a47a758c433e11ebdf2b121",
+      "preserved_optimized_sha256": "cc901e5b237b781720fa104b75db07987adadbc48a47a758c433e11ebdf2b121",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_152457.jpg",
+      "original_bytes": 6673793,
+      "original_sha256": "4046b5ea21270ed212da016e8a6dcaf48aa6dbd1949ed695233649fe112b90c4",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1R0t0zQJD4UGtVoV8LYTkUVS-1KNFGcXC",
+        "1KBDhhJL2p35R9KvbAOaGipy9rSZmGPek"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1R0t0zQJD4UGtVoV8LYTkUVS-1KNFGcXC",
+        "1KBDhhJL2p35R9KvbAOaGipy9rSZmGPek"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:24:58"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_152524.jpg",
+      "src": "/photos/20261016_152524.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-16T15:25:24",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 301732,
+      "local_sha256": "f5f37a7df4eb400c4c80dc663881132dddf4a5a68e595982c3659f3caf529581",
+      "preserved_optimized_sha256": "f5f37a7df4eb400c4c80dc663881132dddf4a5a68e595982c3659f3caf529581",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_152524.jpg",
+      "original_bytes": 7080493,
+      "original_sha256": "da83c1d1396ac88a8aa701c22fb764836c7b1e2bee5c30a6b6654b8ef8103a5e",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1kdAnftizxCZbY8UsrTyfUwNKZDIbaN_y",
+        "1CxZCHgnax_KqMb8JqisrQoY19TvgPFSG"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1kdAnftizxCZbY8UsrTyfUwNKZDIbaN_y",
+        "1CxZCHgnax_KqMb8JqisrQoY19TvgPFSG"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:25:24"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261016_153217.jpg",
+      "src": "/photos/20261016_153217.jpg",
+      "w": 1600,
+      "h": 685,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-16T15:32:17",
+      "capture_date": "2026-10-16",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-16",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Bala",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 369321,
+      "local_sha256": "9ddab6a2dd2f65a964b9b07ebb77643935790c79ef5b35e66a71b164e126e426",
+      "preserved_optimized_sha256": "9ddab6a2dd2f65a964b9b07ebb77643935790c79ef5b35e66a71b164e126e426",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261016_153217.jpg",
+      "original_bytes": 13930436,
+      "original_sha256": "dd33ad84e9c71e1d1bc4872d1081dffad891a0a5aef781e76b8e90b0b267ba89",
+      "oriented_original_w": 8160,
+      "oriented_original_h": 3496,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1HTCZ8K8Y6Zfd3aYswrpdzoN-ryhsDnN6"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1HTCZ8K8Y6Zfd3aYswrpdzoN-ryhsDnN6"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:16 15:32:17"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261018_183325.jpg",
+      "src": "/photos/20261018_183325.jpg",
+      "w": 747,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-18T18:33:25",
+      "capture_date": "2026-10-18",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-18",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Toronto Waterfront",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 140715,
+      "local_sha256": "9671d09abf78c0343cc81b53ab87c8dab1f2f0919a3e302eead55a8f47c89f81",
+      "preserved_optimized_sha256": "9671d09abf78c0343cc81b53ab87c8dab1f2f0919a3e302eead55a8f47c89f81",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261018_183325.jpg",
+      "original_bytes": 5326460,
+      "original_sha256": "ee5a264a207514345d180e1e91000dc453d8f33f3eb681e3412c8dd8a54c0b0b",
+      "oriented_original_w": 1868,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1d5fv8rd1J_SQoz6OncpZTYU3h3rq5p5C"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1d5fv8rd1J_SQoz6OncpZTYU3h3rq5p5C"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:18 18:33:25"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261018_184539.jpg",
+      "src": "/photos/20261018_184539.jpg",
+      "w": 1600,
+      "h": 746,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-18T18:45:40",
+      "capture_date": "2026-10-18",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-18",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Toronto Waterfront",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 156391,
+      "local_sha256": "f7960184adb5ad1bfc61cefb56b30cc3515266cd07e23cc6320f3404621115f5",
+      "preserved_optimized_sha256": "f7960184adb5ad1bfc61cefb56b30cc3515266cd07e23cc6320f3404621115f5",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261018_184539.jpg",
+      "original_bytes": 6009367,
+      "original_sha256": "f8c92a01884c7167319b8015b3d1f4dc48af0f19a98b656958f722e00a1e1b0a",
+      "oriented_original_w": 12000,
+      "oriented_original_h": 5596,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "18wc5U6_IDRq0jQ9apQ6vGuvOEaR3n-7X"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "18wc5U6_IDRq0jQ9apQ6vGuvOEaR3n-7X"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:18 18:45:40"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261018_190034.jpg",
+      "src": "/photos/20261018_190034.jpg",
+      "w": 685,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-18T19:00:35",
+      "capture_date": "2026-10-18",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-18",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Toronto Waterfront",
+      "exact_location_verified": false,
+      "suitability": "Reserve: soft distant swans and cluttered shoreline",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 123276,
+      "local_sha256": "8cde3e4d1921d5f2ecc3c2ceca7fb3e425d029f62100672ec12a5ea5f9cb7856",
+      "preserved_optimized_sha256": "8cde3e4d1921d5f2ecc3c2ceca7fb3e425d029f62100672ec12a5ea5f9cb7856",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261018_190034.jpg",
+      "original_bytes": 825764,
+      "original_sha256": "cd2155683ffbd7204cb6f000c23a227ecb5a6c33c09b29579fa10e299b88011c",
+      "oriented_original_w": 1748,
+      "oriented_original_h": 4080,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1956fZOwtMEVOP3uN29hpIixlWGykQJIV"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1956fZOwtMEVOP3uN29hpIixlWGykQJIV"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:18 19:00:35"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261018_190055.jpg",
+      "src": "/photos/20261018_190055.jpg",
+      "w": 1600,
+      "h": 685,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-18T19:00:55",
+      "capture_date": "2026-10-18",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-18",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Toronto Waterfront",
+      "exact_location_verified": false,
+      "suitability": "Reserve: usable but repeated skyline subject",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 111314,
+      "local_sha256": "e03ded9bd18c3424ed43572d6ed5cde396e1ba38768f0d94a94a5c6746a16e27",
+      "preserved_optimized_sha256": "e03ded9bd18c3424ed43572d6ed5cde396e1ba38768f0d94a94a5c6746a16e27",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261018_190055.jpg",
+      "original_bytes": 1459396,
+      "original_sha256": "927a235fd52fe9d1288a896e84b7964e19c1e90dbd793400ca650b8479dc3345",
+      "oriented_original_w": 4080,
+      "oriented_original_h": 1748,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1CmZbJz6XCnfaE_8MKZ5hZCFNY52aTOQi"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1CmZbJz6XCnfaE_8MKZ5hZCFNY52aTOQi"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:18 19:00:55"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261018_190232.jpg",
+      "src": "/photos/20261018_190232.jpg",
+      "w": 1600,
+      "h": 685,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-18T19:02:33",
+      "capture_date": "2026-10-18",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-18",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Toronto Waterfront",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 93413,
+      "local_sha256": "e3b56bd8e9e074cbf982d88d99d1a27a58dac37ff0469817f003d6968fb0e4b2",
+      "preserved_optimized_sha256": "e3b56bd8e9e074cbf982d88d99d1a27a58dac37ff0469817f003d6968fb0e4b2",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261018_190232.jpg",
+      "original_bytes": 1249859,
+      "original_sha256": "299b10548f1c93f538666fb012eccc1cfd084f49cff994f647ea2b5ddea3dcba",
+      "oriented_original_w": 4080,
+      "oriented_original_h": 1748,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1Bn5f_jesuvftuxtQSf0plzogKN3ska3c"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1Bn5f_jesuvftuxtQSf0plzogKN3ska3c"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:18 19:02:33"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261018_190242.jpg",
+      "src": "/photos/20261018_190242.jpg",
+      "w": 1600,
+      "h": 685,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-18T19:02:42",
+      "capture_date": "2026-10-18",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-18",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Toronto Waterfront",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 75079,
+      "local_sha256": "4e6093b74c03af550960f41f1201d536178e4f988a624879c5ea1d24843bf1c8",
+      "preserved_optimized_sha256": "4e6093b74c03af550960f41f1201d536178e4f988a624879c5ea1d24843bf1c8",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261018_190242.jpg",
+      "original_bytes": 1189445,
+      "original_sha256": "26e453db6a98b08e9995531478933b3bfa6d80d5811e1eca4899ed546bac04f2",
+      "oriented_original_w": 4080,
+      "oriented_original_h": 1748,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1h9i8voO78H_rF5uvqIQBzTwhjf73E06i"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1h9i8voO78H_rF5uvqIQBzTwhjf73E06i"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:18 19:02:42"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261018_190757.jpg",
+      "src": "/photos/20261018_190757.jpg",
+      "w": 1600,
+      "h": 746,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-18T19:07:58",
+      "capture_date": "2026-10-18",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-18",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Toronto Waterfront",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 104101,
+      "local_sha256": "ea50db249a67878a561adde82ff1e3750662754a1313bfe54a5519eab0a20cdf",
+      "preserved_optimized_sha256": "ea50db249a67878a561adde82ff1e3750662754a1313bfe54a5519eab0a20cdf",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261018_190757.jpg",
+      "original_bytes": 8687062,
+      "original_sha256": "0e10732b41ab51010289f4bb06fc362b1aa2287783d0c3f6170a1390a5ae4b62",
+      "oriented_original_w": 12000,
+      "oriented_original_h": 5596,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1tF0wIjPtgFIafbGoagVWi59t0jlZEcER"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1tF0wIjPtgFIafbGoagVWi59t0jlZEcER"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:18 19:07:58"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261018_191242.jpg",
+      "src": "/photos/20261018_191242.jpg",
+      "w": 1600,
+      "h": 746,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-18T19:12:46",
+      "capture_date": "2026-10-18",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-18",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Toronto Waterfront",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 150344,
+      "local_sha256": "359d8851cd0154651690ce1e6d23d2210169f0b48e5b053abdd0f65eb408ffdf",
+      "preserved_optimized_sha256": "359d8851cd0154651690ce1e6d23d2210169f0b48e5b053abdd0f65eb408ffdf",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261018_191242.jpg",
+      "original_bytes": 8660147,
+      "original_sha256": "a59ff4ed0ecfa0cfa9007ff4731cfdd8a8197489e5f35f33056dfec7ac91d883",
+      "oriented_original_w": 12000,
+      "oriented_original_h": 5596,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1o6BHN8vVm52cOOry2O7ET6XOYuu-bc3B"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1o6BHN8vVm52cOOry2O7ET6XOYuu-bc3B"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:18 19:12:46"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261105_085148.jpg",
+      "src": "/photos/20261105_085148.jpg",
+      "w": 747,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-11-05T08:51:48",
+      "capture_date": "2026-11-05",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: outside four-chapter prototype; destination unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 370787,
+      "local_sha256": "ca73680a3e4c1a9ea4792565404878d598dcd563408111397c92c4b83d89513c",
+      "preserved_optimized_sha256": "ca73680a3e4c1a9ea4792565404878d598dcd563408111397c92c4b83d89513c",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261105_085148.jpg",
+      "original_bytes": 7948918,
+      "original_sha256": "44872e0d506ad944257a226f94384c99f24a7dc1bc7e921665a82bdda6b2a6ca",
+      "oriented_original_w": 1868,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1iUbKqd57DWm1_vvUOI0is8kb4K2XXedq"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1iUbKqd57DWm1_vvUOI0is8kb4K2XXedq"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:11:05 08:51:48"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261105_120448.jpg",
+      "src": "/photos/20261105_120448.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-11-05T12:04:48",
+      "capture_date": "2026-11-05",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: outside four-chapter prototype; destination unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 323158,
+      "local_sha256": "f55efc308691a0a7d860f74bba73bfc31b0487c949bbfd0295cf5d861b7a676c",
+      "preserved_optimized_sha256": "f55efc308691a0a7d860f74bba73bfc31b0487c949bbfd0295cf5d861b7a676c",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261105_120448.jpg",
+      "original_bytes": 2824633,
+      "original_sha256": "d7b43ac34fed8d39b64fcf5b77930fc42c1a9b06d194df7fa4cf4c7ae8093fc2",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1V4Va4id6b6d-KuVIinJey4W8J0dxCigJ"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1V4Va4id6b6d-KuVIinJey4W8J0dxCigJ"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:11:05 12:04:48"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261105_123826.jpg",
+      "src": "/photos/20261105_123826.jpg",
+      "w": 685,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-11-05T12:38:26",
+      "capture_date": "2026-11-05",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: outside four-chapter prototype; destination unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 229323,
+      "local_sha256": "bb6ffc3b0e2c7e7fd0d81fe440e5f4fdbf64c440c7f7c8e0fb306404a1fb9cfc",
+      "preserved_optimized_sha256": "bb6ffc3b0e2c7e7fd0d81fe440e5f4fdbf64c440c7f7c8e0fb306404a1fb9cfc",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261105_123826.jpg",
+      "original_bytes": 9496005,
+      "original_sha256": "6fab270b9a5b12cd1eb12e83024d72b0090822650a2af8fd666d52ef67a3d3cd",
+      "oriented_original_w": 3496,
+      "oriented_original_h": 8160,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "19FSdqkG1vBTcTLQXE9weXsr-wbjz8yXZ"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "19FSdqkG1vBTcTLQXE9weXsr-wbjz8yXZ"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:11:05 12:38:26"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261105_132627.jpg",
+      "src": "/photos/20261105_132627.jpg",
+      "w": 747,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-11-05T13:26:27",
+      "capture_date": "2026-11-05",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: outside four-chapter prototype; destination unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 253939,
+      "local_sha256": "c41837a0c9b0b2abf1437f7f000038420e016ce8276f5dbd00029d1d75fa701e",
+      "preserved_optimized_sha256": "c41837a0c9b0b2abf1437f7f000038420e016ce8276f5dbd00029d1d75fa701e",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261105_132627.jpg",
+      "original_bytes": 6465028,
+      "original_sha256": "0c4eb16912f38bc69af0660cd70755a7e981b0bd53ff01249d982589ae31077d",
+      "oriented_original_w": 1868,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1bpg_3KRVsTASLA5Qoy6F9XK6KMWfdd1a"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1bpg_3KRVsTASLA5Qoy6F9XK6KMWfdd1a"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:11:05 13:26:27"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261105_134924.jpg",
+      "src": "/photos/20261105_134924.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-11-05T13:49:24",
+      "capture_date": "2026-11-05",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: outside four-chapter prototype; destination unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 156110,
+      "local_sha256": "1cddb0bd3bcad0e515f268de50de36ce5169da671c5ef28a262fd3cc3ac4a160",
+      "preserved_optimized_sha256": "1cddb0bd3bcad0e515f268de50de36ce5169da671c5ef28a262fd3cc3ac4a160",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261105_134924.jpg",
+      "original_bytes": 3989053,
+      "original_sha256": "bdce94e3b85835241a33a4ce0ae102baeb5ffff33b885c71d5c3d72614a5f8aa",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1hFij0nIX18nnuPqDB6wO_byqzCvJUNlv"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1hFij0nIX18nnuPqDB6wO_byqzCvJUNlv"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:11:05 13:49:24"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261105_135207.jpg",
+      "src": "/photos/20261105_135207.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-11-05T13:52:08",
+      "capture_date": "2026-11-05",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: outside four-chapter prototype; destination unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 283749,
+      "local_sha256": "53a2aeb3900beca54da018640c0f117d6727732033474e6044760c4e4bacd507",
+      "preserved_optimized_sha256": "53a2aeb3900beca54da018640c0f117d6727732033474e6044760c4e4bacd507",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261105_135207.jpg",
+      "original_bytes": 2932314,
+      "original_sha256": "9e5984ef8aa8f5713056082d70caf8046c36b03f6262c137c92bc508c14d8e77",
+      "oriented_original_w": 2736,
+      "oriented_original_h": 3648,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "13tRvX0h242mdReesMOI-Onpo4N9lMaAw"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "13tRvX0h242mdReesMOI-Onpo4N9lMaAw"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:11:05 13:52:08"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261105_135800.jpg",
+      "src": "/photos/20261105_135800.jpg",
+      "w": 686,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-11-05T13:58:00",
+      "capture_date": "2026-11-05",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: outside four-chapter prototype; destination unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 224909,
+      "local_sha256": "d6d05015022a2c15747a62e5a5bf1e74102d3fcfe6c3643e7ce4b29a081aa263",
+      "preserved_optimized_sha256": "d6d05015022a2c15747a62e5a5bf1e74102d3fcfe6c3643e7ce4b29a081aa263",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261105_135800.jpg",
+      "original_bytes": 2281715,
+      "original_sha256": "a9241e8965e38ccbb57d70d29e3b5385ce4190d0e539804a611f58ea5c8f586f",
+      "oriented_original_w": 1716,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1l5yvT07-8kO3oU6NsAxnxdKP6OdSbyXa"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1l5yvT07-8kO3oU6NsAxnxdKP6OdSbyXa"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:11:05 13:58:00"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "20261105_140242.jpg",
+      "src": "/photos/20261105_140242.jpg",
+      "w": 685,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-11-05T14:02:42",
+      "capture_date": "2026-11-05",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: outside four-chapter prototype; destination unresolved",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 175709,
+      "local_sha256": "7f5cc1a60dbd6f5a50c6dc68491342bbebfa2eb5b3deffe2f4e51acb6210718b",
+      "preserved_optimized_sha256": "7f5cc1a60dbd6f5a50c6dc68491342bbebfa2eb5b3deffe2f4e51acb6210718b",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/20261105_140242.jpg",
+      "original_bytes": 7955630,
+      "original_sha256": "fb3829b8c6a610a830ecca22c95094d067930ccc81a3d17df39c94ffcdc38226",
+      "oriented_original_w": 3496,
+      "oriented_original_h": 8160,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1_3YoEJdB67Ogmc68yXCAeB2yEs5hjPrQ"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1_3YoEJdB67Ogmc68yXCAeB2yEs5hjPrQ"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:11:05 14:02:42"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "IMG-20261011-WA0077.jpg",
+      "src": "/photos/IMG-20261011-WA0077.jpg",
+      "w": 746,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": null,
+      "capture_date": null,
+      "capture_time_source": null,
+      "filename_date_hint": "2026-10-11",
+      "filename_date_hint_is_verified_capture_date": false,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: unknown capture timestamp",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 329651,
+      "local_sha256": "69c273ef61f36c1a22f28b0be6b6b46780c0939a0fb736cda671ee3c14e56e58",
+      "preserved_optimized_sha256": "69c273ef61f36c1a22f28b0be6b6b46780c0939a0fb736cda671ee3c14e56e58",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/IMG-20261011-WA0077.jpg",
+      "original_bytes": 1149949,
+      "original_sha256": "a1c2e60c624d2ed040e6068fdeb2462659d323eaa6f5cda37f24bf3864602bb4",
+      "oriented_original_w": 1939,
+      "oriented_original_h": 4160,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1LPzqL1V9996keVuEByr2CRcDGVXx9YCT"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1LPzqL1V9996keVuEByr2CRcDGVXx9YCT"
+      ],
+      "all_catalogue_capture_times_for_filename": [],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "IMG-20261105-WA0318.jpg",
+      "src": "/photos/IMG-20261105-WA0318.jpg",
+      "w": 685,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": null,
+      "capture_date": null,
+      "capture_time_source": null,
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": false,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: unknown capture timestamp",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 214008,
+      "local_sha256": "55a13c36ffaa0fecdcf3f8592596af7f5c4e35b25731883d7f525183153b2497",
+      "preserved_optimized_sha256": "55a13c36ffaa0fecdcf3f8592596af7f5c4e35b25731883d7f525183153b2497",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/IMG-20261105-WA0318.jpg",
+      "original_bytes": 597333,
+      "original_sha256": "293df4541b02cea0b9a2e4c93b93c7b30bcdd951d8ab6ab0676ab87b0d76cda0",
+      "oriented_original_w": 1748,
+      "oriented_original_h": 4080,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "170sSyMI1dsO3O9WjHp29z8ZyoRHTuIhw"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "170sSyMI1dsO3O9WjHp29z8ZyoRHTuIhw"
+      ],
+      "all_catalogue_capture_times_for_filename": [],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "IMG-20261105-WA0598.jpg",
+      "src": "/photos/IMG-20261105-WA0598.jpg",
+      "w": 685,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": null,
+      "capture_date": null,
+      "capture_time_source": null,
+      "filename_date_hint": "2026-11-05",
+      "filename_date_hint_is_verified_capture_date": false,
+      "timezone": null,
+      "chapter_stop_map_association": null,
+      "exact_location_verified": false,
+      "suitability": "Defer: unknown capture timestamp",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 287299,
+      "local_sha256": "a3d66387d67f3809ce6e203aa5ce02fcb73edf83ef4b1db573c0bbb2ce13ff79",
+      "preserved_optimized_sha256": "a3d66387d67f3809ce6e203aa5ce02fcb73edf83ef4b1db573c0bbb2ce13ff79",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/IMG-20261105-WA0598.jpg",
+      "original_bytes": 944307,
+      "original_sha256": "9141070dd3a78dc6de5d7f3bb35e01ea461be5172bc816a88333e6808683dc3d",
+      "oriented_original_w": 1748,
+      "oriented_original_h": 4080,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1I7kKEX4BC5ebdzpfPJwpnPO1RhqyQHOj"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1I7kKEX4BC5ebdzpfPJwpnPO1RhqyQHOj"
+      ],
+      "all_catalogue_capture_times_for_filename": [],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "IMG_20261012_090214.jpg",
+      "src": "/photos/IMG_20261012_090214.jpg",
+      "w": 720,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T09:02:10",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 128323,
+      "local_sha256": "c59b0096138bbac970fd9a3a405407d85b3346f8648f408f43785329ba0e54bf",
+      "preserved_optimized_sha256": "c59b0096138bbac970fd9a3a405407d85b3346f8648f408f43785329ba0e54bf",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/IMG_20261012_090214.jpg",
+      "original_bytes": 2311257,
+      "original_sha256": "82b440a1f82044fc3f0d79f44f35153c2afbb2e1308a196691a92548702f635a",
+      "oriented_original_w": 1800,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1fDBQSEi6zKE8lFTB6bXdpR6D4fn19YO_",
+        "1ncsOy4XeazUmMVv7EhyBEm94UlSQ2P30"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1fDBQSEi6zKE8lFTB6bXdpR6D4fn19YO_",
+        "1ncsOy4XeazUmMVv7EhyBEm94UlSQ2P30"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 09:02:10"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "IMG_20261012_090216.jpg",
+      "src": "/photos/IMG_20261012_090216.jpg",
+      "w": 720,
+      "h": 1600,
+      "orientation": "portrait",
+      "capture_stamp": "2026-10-12T09:02:15",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Reserve: related scene or visually redundant burst; do not pad",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 135514,
+      "local_sha256": "8b99758deb2cf18d3af8dea74b5221e010418820674c742a9c7e877a7ddb2363",
+      "preserved_optimized_sha256": "8b99758deb2cf18d3af8dea74b5221e010418820674c742a9c7e877a7ddb2363",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/IMG_20261012_090216.jpg",
+      "original_bytes": 2345041,
+      "original_sha256": "1c02dd0d8f66dd776a2206d64619eb53470779095c5aef51fb2b73e852b2c854",
+      "oriented_original_w": 1800,
+      "oriented_original_h": 4000,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "14oyZm41GH9ZghBsTpwcIEr2g5CrQuEnr",
+        "1nxjHeA7eBE-C9-LFV5Jz0rsXUCGLI1JJ"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "14oyZm41GH9ZghBsTpwcIEr2g5CrQuEnr",
+        "1nxjHeA7eBE-C9-LFV5Jz0rsXUCGLI1JJ"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 09:02:15"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "IMG_20261012_090842.jpg",
+      "src": "/photos/IMG_20261012_090842.jpg",
+      "w": 1600,
+      "h": 900,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-12T09:08:42",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Recommended clean prototype pick",
+      "selected_in_observed_chapters": true,
+      "recommended_in_clean_cut": true,
+      "individual_derivative_visually_reviewed": true,
+      "local_bytes": 60577,
+      "local_sha256": "aef58c7b5dbf8366aad2c02c86ede8b7e18725960a089e66b8fe9d0544cfb6f4",
+      "preserved_optimized_sha256": "aef58c7b5dbf8366aad2c02c86ede8b7e18725960a089e66b8fe9d0544cfb6f4",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/IMG_20261012_090842.jpg",
+      "original_bytes": 516971,
+      "original_sha256": "f1d07f84d035cf5030f75a3c4b9dd0b32453ef6d3e237085e2ac06f4802bf2f4",
+      "oriented_original_w": 1920,
+      "oriented_original_h": 1080,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "10qSBuUIwGJaNiBsvo5SMKHocHyv7E2LL"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "10qSBuUIwGJaNiBsvo5SMKHocHyv7E2LL"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 09:08:42"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    },
+    {
+      "filename": "IMG_20261012_091121.jpg",
+      "src": "/photos/IMG_20261012_091121.jpg",
+      "w": 1600,
+      "h": 900,
+      "orientation": "landscape",
+      "capture_stamp": "2026-10-12T09:11:21",
+      "capture_date": "2026-10-12",
+      "capture_time_source": "Local original EXIF corroborated by source inventory",
+      "filename_date_hint": "2026-10-12",
+      "filename_date_hint_is_verified_capture_date": true,
+      "timezone": null,
+      "chapter_stop_map_association": "Niagara Falls",
+      "exact_location_verified": false,
+      "suitability": "Reserve: clean or distinct scene; respect source chronology",
+      "selected_in_observed_chapters": false,
+      "recommended_in_clean_cut": false,
+      "individual_derivative_visually_reviewed": false,
+      "local_bytes": 106682,
+      "local_sha256": "48e836957e9cbb75aa35cf89abce5e3ca6125dfa68861dc0e77016efee088a57",
+      "preserved_optimized_sha256": "48e836957e9cbb75aa35cf89abce5e3ca6125dfa68861dc0e77016efee088a57",
+      "local_matches_preserved_optimized_sha256": true,
+      "original_path": "/home/ubuntu/family-travel-film/app/photos/IMG_20261012_091121.jpg",
+      "original_bytes": 615416,
+      "original_sha256": "2145ba28ea47b9c6027954997a340e583994aef43d64dd91199e929d15c9e6ff",
+      "oriented_original_w": 1920,
+      "oriented_original_h": 1080,
+      "derivative_dimensions_match_metadata": true,
+      "full_frame_proportional_resize_dimensions_match": true,
+      "all_catalogue_record_ids_for_filename": [
+        "1EQgqujr1OfqXoH45--G0-KE1RhjsJ1sK"
+      ],
+      "source_ids_matching_original_byte_size": [
+        "1EQgqujr1OfqXoH45--G0-KE1RhjsJ1sK"
+      ],
+      "all_catalogue_capture_times_for_filename": [
+        "2026:10:12 09:11:21"
+      ],
+      "original_matches_catalogued_source_byte_size": true
+    }
+  ]
+}

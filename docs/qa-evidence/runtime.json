@@ -1,0 +1,1064 @@
+{
+  "started_utc": "2026-12-31T22:21:26.419072+00:00",
+  "url": "http://localhost:3000",
+  "browser": "/usr/bin/chromium",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "launch_flags": [
+    "--no-sandbox",
+    "--enable-webgl",
+    "--use-gl=angle",
+    "--use-angle=swiftshader"
+  ],
+  "assertions": [
+    {
+      "name": "WebGL and all selected photographs ready",
+      "pass": true,
+      "details": 24
+    },
+    {
+      "name": "Dimensional cover rotates from start to midpoint",
+      "pass": true,
+      "details": [
+        -0.0011526338135415017,
+        -0.8851437301489268
+      ]
+    },
+    {
+      "name": "Music starts after Open diary",
+      "pass": true,
+      "details": [
+        {
+          "src": "http://localhost:3000/music.mp3",
+          "paused": false,
+          "muted": false,
+          "time": 5.980962,
+          "volume": 0.28,
+          "ready": 4,
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "Two successive photo beats preserve physical mesh IDs",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Two successive photo beats do not turn pages",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Camera/book held during photo beats",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "Actual midturn geometry is nonplanar (not a rigid rectangle)",
+      "pass": false,
+      "details": {
+        "vertices": 1625,
+        "z_range": 2.6404857635498047e-05,
+        "best_fit_plane_rms": 9.3323012673056e-07,
+        "best_fit_plane_max_distance": 3.6529061069858516e-06,
+        "singular_values": [
+          0.07849320921267684,
+          0.0014069228568908735,
+          3.761970910089545e-05
+        ],
+        "sample_progress": 0.0277820512820509
+      }
+    },
+    {
+      "name": "Pause freezes a partly curled leaf",
+      "pass": false,
+      "details": {
+        "phase": [
+          "holding",
+          "holding"
+        ],
+        "chapter": [
+          1,
+          1
+        ],
+        "beat": [
+          0,
+          0
+        ],
+        "elapsed": [
+          0.216699999999997,
+          0.216699999999997
+        ],
+        "progress": [
+          0.0277820512820509,
+          0.0277820512820509
+        ],
+        "leafProgress": [
+          0,
+          0
+        ],
+        "coverRotation": [
+          -3.141592653589793,
+          -3.141592653589793
+        ],
+        "turns": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Pause freezes audio transport",
+      "pass": true,
+      "details": [
+        [
+          {
+            "src": "http://localhost:3000/music.mp3",
+            "paused": true,
+            "muted": false,
+            "time": 38.26068,
+            "volume": 0.28,
+            "ready": 4,
+            "error": null
+          }
+        ],
+        [
+          {
+            "src": "http://localhost:3000/music.mp3",
+            "paused": true,
+            "muted": false,
+            "time": 38.26068,
+            "volume": 0.28,
+            "ready": 4,
+            "error": null
+          }
+        ]
+      ]
+    },
+    {
+      "name": "No unhandled browser page errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "samples": {
+    "01_closed_cover": {
+      "state": {
+        "phase": "closed",
+        "chapter": 0,
+        "beat": 0,
+        "progress": 0,
+        "ready": true,
+        "playing": false,
+        "reducedMotion": false,
+        "turns": 0,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 0,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": 0,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 14,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          }
+        ]
+      },
+      "seconds": 11.258132436000324
+    },
+    "02_opening_start": {
+      "state": {
+        "phase": "opening",
+        "chapter": 0,
+        "beat": 0,
+        "progress": 0.011099999999999758,
+        "ready": true,
+        "playing": true,
+        "reducedMotion": false,
+        "turns": 0,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 0.033299999999999275,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -0.0011526338135415017,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 31,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          }
+        ]
+      },
+      "seconds": 13.738125327000034
+    },
+    "03_opening_mid": {
+      "state": {
+        "phase": "opening",
+        "chapter": 0,
+        "beat": 0,
+        "progress": 0.3500000000000006,
+        "ready": true,
+        "playing": true,
+        "reducedMotion": false,
+        "turns": 0,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 1.0500000000000018,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -0.8851437301489268,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 37,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          }
+        ]
+      },
+      "seconds": 15.637547077999898
+    },
+    "04_open_first_spread": {
+      "state": {
+        "phase": "holding",
+        "chapter": 0,
+        "beat": 0,
+        "progress": 0.014935897435897927,
+        "ready": true,
+        "playing": true,
+        "reducedMotion": false,
+        "turns": 0,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 0.11650000000000382,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -3.141592653589793,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 48,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 17432.3
+          }
+        ]
+      },
+      "seconds": 18.490397694999956
+    },
+    "05_same_spread_dissolve": {
+      "state": {
+        "phase": "holding",
+        "chapter": 0,
+        "beat": 1,
+        "progress": 0.0042307692307698465,
+        "ready": true,
+        "playing": true,
+        "reducedMotion": false,
+        "turns": 0,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 0.0330000000000048,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -3.141592653589793,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 89,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 17432.3
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 1,
+            "turns": 0,
+            "at": 29898.4
+          }
+        ]
+      },
+      "seconds": 30.954566023000098
+    },
+    "06_same_spread_beat_two": {
+      "state": {
+        "phase": "holding",
+        "chapter": 0,
+        "beat": 1,
+        "progress": 0.16662820512820584,
+        "ready": true,
+        "playing": true,
+        "reducedMotion": false,
+        "turns": 0,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 1.2997000000000054,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -3.141592653589793,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 95,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 17432.3
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 1,
+            "turns": 0,
+            "at": 29898.4
+          }
+        ]
+      },
+      "seconds": 33.46519148000016
+    },
+    "07_same_spread_beat_three": {
+      "state": {
+        "phase": "holding",
+        "chapter": 0,
+        "beat": 2,
+        "progress": 0.14741025641025687,
+        "ready": true,
+        "playing": true,
+        "reducedMotion": false,
+        "turns": 0,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 1.1498000000000035,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -3.141592653589793,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 135,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 17432.3
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 1,
+            "turns": 0,
+            "at": 29898.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 2,
+            "turns": 0,
+            "at": 43631.2
+          }
+        ]
+      },
+      "seconds": 46.91749331100027
+    },
+    "08_curl_start": {
+      "state": {
+        "phase": "turning",
+        "chapter": 0,
+        "beat": 2,
+        "progress": 0.3125,
+        "ready": true,
+        "playing": true,
+        "reducedMotion": false,
+        "turns": 1,
+        "leafProgress": 0.23193359375,
+        "direction": 1,
+        "queued": 0,
+        "elapsed": 0.5,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -3.141592653589793,
+        "leafVisible": true,
+        "decodedPhotos": 24,
+        "frame": 144,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 17432.3
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 1,
+            "turns": 0,
+            "at": 29898.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 2,
+            "turns": 0,
+            "at": 43631.2
+          },
+          {
+            "phase": "turning",
+            "chapter": 0,
+            "beat": 2,
+            "turns": 1,
+            "at": 47881.1
+          }
+        ]
+      },
+      "seconds": 49.45705621600018
+    },
+    "09_curl_mid_paused": {
+      "state": {
+        "phase": "holding",
+        "chapter": 1,
+        "beat": 0,
+        "progress": 0.0277820512820509,
+        "ready": true,
+        "playing": false,
+        "reducedMotion": false,
+        "turns": 1,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 0.216699999999997,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -3.141592653589793,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 153,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 17432.3
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 1,
+            "turns": 0,
+            "at": 29898.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 2,
+            "turns": 0,
+            "at": 43631.2
+          },
+          {
+            "phase": "turning",
+            "chapter": 0,
+            "beat": 2,
+            "turns": 1,
+            "at": 47881.1
+          },
+          {
+            "phase": "holding",
+            "chapter": 1,
+            "beat": 0,
+            "turns": 1,
+            "at": 53214.2
+          }
+        ]
+      },
+      "seconds": 54.659485267000036
+    },
+    "10_curl_still_paused": {
+      "state": {
+        "phase": "holding",
+        "chapter": 1,
+        "beat": 0,
+        "progress": 0.0277820512820509,
+        "ready": true,
+        "playing": false,
+        "reducedMotion": false,
+        "turns": 1,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 0.216699999999997,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -3.141592653589793,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 220,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 17432.3
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 1,
+            "turns": 0,
+            "at": 29898.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 2,
+            "turns": 0,
+            "at": 43631.2
+          },
+          {
+            "phase": "turning",
+            "chapter": 0,
+            "beat": 2,
+            "turns": 1,
+            "at": 47881.1
+          },
+          {
+            "phase": "holding",
+            "chapter": 1,
+            "beat": 0,
+            "turns": 1,
+            "at": 53214.2
+          }
+        ]
+      },
+      "seconds": 56.47297192699989
+    },
+    "99_failure": {
+      "state": {
+        "phase": "holding",
+        "chapter": 1,
+        "beat": 1,
+        "progress": 0.029910256410255024,
+        "ready": true,
+        "playing": true,
+        "reducedMotion": false,
+        "turns": 1,
+        "leafProgress": 0,
+        "direction": 0,
+        "queued": 0,
+        "elapsed": 0.23329999999998918,
+        "meshIds": {
+          "left": "ed082ce6-6d95-4d5f-ba2e-6d02628953e5",
+          "right": "feb5b905-db95-4a8e-94f4-c4ab9e66cbf6",
+          "leafFront": "b69d5185-b13c-4eaa-ab8a-9fd10ce0c60d",
+          "leafBack": "1c105bd2-5696-4fa2-abb0-1f059d19792e",
+          "cover": "4ec2f2f2-e855-4a7c-b4b3-37312202b0c0"
+        },
+        "camera": [
+          0,
+          2.416298024228134,
+          15.101862651425838
+        ],
+        "book": [
+          0,
+          0,
+          0
+        ],
+        "coverRotation": -3.141592653589793,
+        "leafVisible": false,
+        "decodedPhotos": 24,
+        "frame": 279,
+        "history": [
+          {
+            "phase": "closed",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 2716.098
+          },
+          {
+            "phase": "opening",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 12582.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 0,
+            "turns": 0,
+            "at": 17432.3
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 1,
+            "turns": 0,
+            "at": 29898.4
+          },
+          {
+            "phase": "holding",
+            "chapter": 0,
+            "beat": 2,
+            "turns": 0,
+            "at": 43631.2
+          },
+          {
+            "phase": "turning",
+            "chapter": 0,
+            "beat": 2,
+            "turns": 1,
+            "at": 47881.1
+          },
+          {
+            "phase": "holding",
+            "chapter": 1,
+            "beat": 0,
+            "turns": 1,
+            "at": 53214.2
+          },
+          {
+            "phase": "holding",
+            "chapter": 1,
+            "beat": 1,
+            "turns": 1,
+            "at": 67813.6
+          }
+        ]
+      },
+      "seconds": 68.87949387400022
+    }
+  },
+  "console": [
+    {
+      "type": "debug",
+      "text": "[Manus] Debug collector initialized (no rrweb, UI events only)"
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "type": "debug",
+      "text": "[vite] connected."
+    },
+    {
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "type": "info",
+      "text": "[diary] closed/0/0/0 {left: ed082ce6-6d95-4d5f-ba2e-6d02628953e5, right: feb5b905-db95-4a8e-94f4-c4ab9e66cbf6}"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "info",
+      "text": "[diary] opening/0/0/0 {left: ed082ce6-6d95-4d5f-ba2e-6d02628953e5, right: feb5b905-db95-4a8e-94f4-c4ab9e66cbf6}"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "info",
+      "text": "[diary] holding/0/0/0 {left: ed082ce6-6d95-4d5f-ba2e-6d02628953e5, right: feb5b905-db95-4a8e-94f4-c4ab9e66cbf6}"
+    },
+    {
+      "type": "info",
+      "text": "[diary] holding/0/1/0 {left: ed082ce6-6d95-4d5f-ba2e-6d02628953e5, right: feb5b905-db95-4a8e-94f4-c4ab9e66cbf6}"
+    },
+    {
+      "type": "info",
+      "text": "[diary] holding/0/2/0 {left: ed082ce6-6d95-4d5f-ba2e-6d02628953e5, right: feb5b905-db95-4a8e-94f4-c4ab9e66cbf6}"
+    },
+    {
+      "type": "info",
+      "text": "[diary] turning/0/2/1 {left: ed082ce6-6d95-4d5f-ba2e-6d02628953e5, right: feb5b905-db95-4a8e-94f4-c4ab9e66cbf6}"
+    },
+    {
+      "type": "info",
+      "text": "[diary] holding/1/0/1 {left: ed082ce6-6d95-4d5f-ba2e-6d02628953e5, right: feb5b905-db95-4a8e-94f4-c4ab9e66cbf6}"
+    },
+    {
+      "type": "info",
+      "text": "[diary] holding/1/1/1 {left: ed082ce6-6d95-4d5f-ba2e-6d02628953e5, right: feb5b905-db95-4a8e-94f4-c4ab9e66cbf6}"
+    }
+  ],
+  "page_errors": [],
+  "failed_requests": [
+    {
+      "url": "http://localhost:3000/music.mp3",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "issues": [
+    "Page.wait_for_function: Timeout 12000ms exceeded."
+  ],
+  "source_hashes": {
+    "client/src/diary/BookScene.tsx": "a87897a49383b68721801d813249745f3a263e053e2918c5523c9324a4053d63",
+    "client/src/diary/chapters.ts": "3c593d89a77c99cb4686d296491e3b410826be67706e99a6379f284583fa31fa",
+    "client/src/pages/Home.tsx": "c48bc3faca03d42599c7890416b8dd80948065c7f7cd1ad066612503310253ee"
+  },
+  "three_urls": [
+    "http://localhost:3000/@fs/home/ubuntu/livingdiary/node_modules/.vite/deps/three.js?v=1336fa8d"
+  ],
+  "geometry_probe": "Actual shared Three BufferAttribute.setXYZ observed",
+  "audio_after_start": [
+    {
+      "src": "http://localhost:3000/music.mp3",
+      "paused": false,
+      "muted": false,
+      "time": 5.980962,
+      "volume": 0.28,
+      "ready": 4,
+      "error": null
+    }
+  ],
+  "audio_signal": {
+    "context": "running",
+    "rms": 0.007252475862504466
+  },
+  "actual_leaf_geometry": {
+    "vertices": 1625,
+    "z_range": 2.6404857635498047e-05,
+    "best_fit_plane_rms": 9.3323012673056e-07,
+    "best_fit_plane_max_distance": 3.6529061069858516e-06,
+    "singular_values": [
+      0.07849320921267684,
+      0.0014069228568908735,
+      3.761970910089545e-05
+    ],
+    "sample_progress": 0.0277820512820509
+  },
+  "audio_paused": [
+    [
+      {
+        "src": "http://localhost:3000/music.mp3",
+        "paused": true,
+        "muted": false,
+        "time": 38.26068,
+        "volume": 0.28,
+        "ready": 4,
+        "error": null
+      }
+    ],
+    [
+      {
+        "src": "http://localhost:3000/music.mp3",
+        "paused": true,
+        "muted": false,
+        "time": 38.26068,
+        "volume": 0.28,
+        "ready": 4,
+        "error": null
+      }
+    ]
+  ],
+  "exception": "Traceback (most recent call last):\n  File \"/home/ubuntu/livingdiary/scripts/qa_diary.py\", line 140, in <module>\n    wait(page,\"window.__diary.phase==='turning' && window.__diary.progress>=0.70\")\n  File \"/home/ubuntu/livingdiary/scripts/qa_diary.py\", line 38, in wait\n    page.wait_for_function('() => window.__diary && (' + expr + ')', timeout=timeout, polling=60)\n  File \"/usr/local/lib/python3.12/dist-packages/playwright/sync_api/_generated.py\", line 21502, in wait_for_function\n    self._sync(\n  File \"/usr/local/lib/python3.12/dist-packages/playwright/_impl/_sync_base.py\", line 125, in _sync\n    return task.result()\n           ^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/playwright/_impl/page.py\", line 1611, in wait_for_function\n    return await self._main_frame.wait_for_function(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/playwright/_impl/frame.py\", line 1197, in wait_for_function\n    result = await self._channel.waitForFunction(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py\", line 410, in _mapped\n    return mapper(await awaitable)\n                  ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py\", line 394, in finish\n    raise e from None\n  File \"/usr/local/lib/python3.12/dist-packages/playwright/_impl/channel_owner.py\", line 353, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/playwright/_impl/utils/zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Page.wait_for_function: Timeout 12000ms exceeded.\n",
+  "elapsed_seconds": 70.88988458299991,
+  "continuous_video": "/home/ubuntu/livingdiary/docs/qa-evidence/recordings/page@15087d66ca9135cb728651a1b5b8c3cd.webm",
+  "finished_utc": "2026-12-31T22:22:38.243537+00:00"
+}
